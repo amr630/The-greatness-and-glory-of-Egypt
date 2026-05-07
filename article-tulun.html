@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامع أحمد بن طولون: مئذنة ملوية وساحة تروي أمجاد الطولونيين | عظمة وجلال مصر</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { primary: '#0f172a', secondary: '#eab308', darkbg: '#020617', cardbg: '#ffffff', carddark: '#1e293b' },
+                    fontFamily: { sans: ['IBM Plex Sans Arabic'], heading: ['Cairo'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f8fafc; transition: background-color 0.3s ease; }
+        .dark body { background-color: #0f172a; }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid #e2e8f0; }
+        .dark .glass-nav { background: rgba(15, 23, 42, 0.9); border-bottom: 1px solid #334155; }
+        
+        /* مؤشر تقدم القراءة */
+        #reading-progress { position: fixed; top: 0; left: 0; height: 4px; background: #eab308; z-index: 1000; width: 0%; transition: width 0.1s ease-out; }
+        
+        /* تنسيقات المقال */
+        .prose p { margin-bottom: 2rem; font-size: 1.15rem; line-height: 2.2; color: #475569; }
+        .dark .prose p { color: #cbd5e1; }
+        .prose h2 { font-family: 'Cairo', sans-serif; color: #0f172a; margin-top: 3.5rem; margin-bottom: 1.5rem; font-size: 2rem; font-weight: 900; position: relative; padding-right: 1rem; border-right: 4px solid #eab308; }
+        .dark .prose h2 { color: #f8fafc; }
+        .prose ul { margin-bottom: 2rem; list-style-type: none; padding-right: 1rem; }
+        .prose ul li { position: relative; padding-right: 1.5rem; margin-bottom: 1rem; color: #475569; font-size: 1.15rem; }
+        .dark .prose ul li { color: #cbd5e1; }
+        .prose ul li::before { content: "\f100"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; right: 0; color: #eab308; }
+        .prose img { border-radius: 1.5rem; margin: 3rem 0; width: 100%; box-shadow: 0 10px 30px -10px rgba(0,0,0,0.15); }
+        .drop-cap:first-letter { float: right; font-size: 4rem; line-height: 0.8; margin-left: 0.75rem; color: #eab308; font-family: 'Cairo', sans-serif; font-weight: 900; padding-top: 0.5rem; }
+    </style>
+</head>
+<body class="text-slate-800 dark:text-slate-200 antialiased flex flex-col min-h-screen relative">
+
+    <div id="reading-progress"></div>
+
+    <header class="glass-nav sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-heading font-black text-primary dark:text-white tracking-tight hover:opacity-80 transition">
+                عظمة وجلال مصر
+            </a>
+            <nav class="hidden md:flex items-center gap-6 font-heading font-bold text-sm">
+                <a href="index.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">الرئيسية</a>
+                <a href="category-pharaonic.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">حضارة فرعونية</a>
+                <a href="category-heritage.html" class="text-secondary border-b-2 border-secondary pb-1">تراث وفنون</a>
+                <a href="category-travel.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">سياحة وسفر</a>
+                <a href="my-library.html" class="bg-primary text-white dark:bg-white dark:text-primary px-4 py-2 rounded-full hover:bg-secondary dark:hover:bg-secondary dark:hover:text-white transition flex items-center gap-2 shadow-md">
+                    <i class="fa-solid fa-bookmark"></i> مختاراتي
+                </a>
+            </nav>
+            <div class="flex items-center gap-4 text-slate-500 dark:text-slate-400">
+                <button id="theme-toggle" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition"><i class="fa-solid fa-moon"></i></button>
+                <a href="category-heritage.html" class="hidden md:flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 w-10 h-10 hover:text-secondary transition" title="العودة للقسم"><i class="fa-solid fa-arrow-left"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 lg:px-8 py-10 flex-1">
+        
+        <nav class="text-sm font-bold text-slate-400 mb-8">
+            <a href="index.html" class="hover:text-secondary">الرئيسية</a> 
+            <span class="mx-2">/</span> 
+            <a href="category-heritage.html" class="hover:text-secondary">تراث وفنون</a> 
+            <span class="mx-2">/</span> 
+            <span class="text-primary dark:text-white">جامع ابن طولون</span>
+        </nav>
+
+        <header class="max-w-4xl mx-auto text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-heading font-black text-primary dark:text-white mb-6 leading-[1.3]">جامع أحمد بن طولون: مئذنة ملوية وساحة تروي أمجاد الطولونيين</h1>
+            <p class="text-xl text-slate-500 mb-8">أقدم مساجد مصر التي لا تزال محتفظة بتفاصيلها الأصلية، تحفة معمارية تتسم بالبساطة والمهابة ومئذنتها الفريدة المستوحاة من سامراء.</p>
+            
+            <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-bold text-slate-500">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-monument text-secondary"></i>
+                    <span>عمارة إسلامية</span>
+                </div>
+                <div class="w-1 h-1 bg-slate-300 rounded-full"></div>
+                <div><i class="fa-regular fa-calendar ml-1"></i> 25 مايو 2026</div>
+                <div class="w-1 h-1 bg-slate-300 rounded-full"></div>
+                <div><i class="fa-regular fa-clock ml-1"></i> 11 دقيقة قراءة</div>
+            </div>
+        </header>
+
+        <div class="max-w-6xl mx-auto mb-16 rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl relative h-[400px] md:h-[600px]">
+            <img src="https://awkafonline.gov.eg/web/image/website_awqaf_mosques/64/image_thumbnail" alt="جامع أحمد بن طولون" class="w-full h-full object-cover">
+            <button class="bookmark-btn absolute top-6 right-6 bg-white/90 dark:bg-slate-900/90 w-12 h-12 flex items-center justify-center rounded-full text-slate-400 hover:text-secondary shadow-lg backdrop-blur-sm text-xl z-10" 
+                    data-id="herit-4" 
+                    data-title="جامع أحمد بن طولون: مئذنة ملوية وساحة تروي أمجاد الطولونيين" 
+                    data-img="https://images.unsplash.com/photo-1562683935-86f7b1d1fc1e?auto=format&fit=crop&w=1200&q=80" 
+                    data-cat="تراث وفنون" 
+                    data-url="article-tulun.html" 
+                    title="حفظ المقال">
+                <i class="fa-regular fa-bookmark"></i>
+            </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-7xl mx-auto">
+            
+            <aside class="hidden lg:block lg:col-span-3">
+                <div class="sticky top-28 bg-white dark:bg-carddark p-6 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-800">
+                    <h3 class="font-heading font-black text-xl text-primary dark:text-white mb-6 border-b border-slate-100 dark:border-slate-800 pb-4">محتويات المقال</h3>
+                    <ul class="space-y-4 text-sm font-bold text-slate-500">
+                        <li><a href="#intro" class="hover:text-secondary transition block">ثالث جوامع مصر الإسلامية</a></li>
+                        <li><a href="#minaret" class="hover:text-secondary transition block">المئذنة الملوية: لغز التصميم</a></li>
+                        <li><a href="#arches" class="hover:text-secondary transition block">العقود المدببة وسر الصمود</a></li>
+                        <li><a href="#courtyard" class="hover:text-secondary transition block">الصحن والفسقية والزيادات</a></li>
+                        <li><a href="#legacy" class="hover:text-secondary transition block">أسطورة جبل يشكر</a></li>
+                    </ul>
+                    
+                    <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-800 text-center">
+                        <p class="text-xs font-bold text-slate-400 mb-3">شارك الأثر:</p>
+                        <div class="flex justify-center gap-2">
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#1877F2] hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></button>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#1DA1F2] hover:text-white transition"><i class="fa-brands fa-twitter"></i></button>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#25D366] hover:text-white transition"><i class="fa-brands fa-whatsapp"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <article class="lg:col-span-9 prose max-w-none">
+                
+                <p id="intro" class="drop-cap">
+                    فوق ربوة صخرية تُعرف بـ "جبل يشكر"، يرتفع جامع أحمد بن طولون ليكون شاهداً حياً على واحدة من أزهى عصور مصر الإسلامية. بُني الجامع عام 879م (265هـ)، ويُعتبر ثالث جامع بُني في مصر بعد جامعي عمرو بن العاص والعسكر، ولكنه يتفرد بكونه الأقدم الذي احتفظ بحالته الأصلية وتصميمه المعماري دون تغيير جوهري، ليصبح درة تاج العمارة الإسلامية المبكرة في مصر.
+                </p>
+
+                <p>
+                    جاء أحمد بن طولون، مؤسس الدولة الطولونية، برؤية معمارية متأثرة بمسقط رأسه في "سامراء" بالعراق، فأراد بناء جامع لا تلتهمه النيران ولا تغرقه المياه، فاستخدم الآجر (الطوب الأحمر المحروق) والرخام والجص، ليخلق كياناً معمارياً صامداً لأكثر من ألف ومائة عام.
+                </p>
+
+                <h2 id="minaret">المئذنة الملوية: لغز التصميم الفريد</h2>
+                <p>
+                    أكثر ما يميز هذا الجامع هي مئذنته الفريدة، وهي المئذنة الوحيدة في مصر ذات السلم الخارجي الملتف حول جسمها بشكل حلزوني. تحكي الأسطورة أن ابن طولون كان يعبث بقطعة من الورق، فلفها حول إصبعه وصارت لولبية، وعندما سأله المهندسون عن تصميم المئذنة، أراهم شكل الورقة.
+                </p>
+                <p>
+                    هذا التصميم مستوحى بشكل مباشر من "مئذنة الملوية" في جامع سامراء بالعراق. يبلغ ارتفاع المئذنة الحالية حوالي 40 متراً، وتوفر من شرفتها العلوية إطلالة بانورامية ساحرة على القاهرة القديمة وقلعة صلاح الدين وجبل المقطم.
+                </p>
+
+                <img src="https://scontent.fcai19-4.fna.fbcdn.net/v/t1.6435-9/68746828_2753870861317791_7981746916281024512_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=dd6889&_nc_ohc=ZjP0yqG-zYcQ7kNvwEYNBXJ&_nc_oc=AdqEVFCddUKmpJLWWEd-4jgXNlvCItpyBBvd1BhI_6hURABe47RxtNGHLUYNl5MOPic&_nc_zt=23&_nc_ht=scontent.fcai19-4.fna&_nc_gid=QXsYwjTmTR3dielzeXKQqg&_nc_ss=7b2a8&oh=00_Af7voNe-xuHyhfUkhKSn2mFJLmmLPIx9y1G7kxOSXtm5_Q&oe=6A204B4D" alt="المئذنة الملوية لجامع ابن طولون">
+                <span class="block text-center text-sm text-slate-400 mt-2 mb-8">المئذنة الحلزونية، العنصر المعماري الأكثر تميزاً في الجامع، تعكس تأثر العمارة المصرية بالفنون العراقية آنذاك.</span>
+
+                <blockquote class="border-r-8 border-secondary pr-8 my-12 py-6 bg-slate-50 dark:bg-carddark rounded-l-3xl shadow-sm text-center md:text-right">
+                    <p class="text-2xl md:text-3xl font-heading font-black text-primary dark:text-white leading-relaxed italic mb-0">
+                        "في رحاب ابن طولون، الصمت له صوت، والساحة الشاسعة تمنح الروح شعوراً بالحرية والسمو لا تجده في أي مسجد آخر."
+                    </p>
+                </blockquote>
+
+                <h2 id="arches">العقود المدببة وسر الصمود</h2>
+                <p>
+                    يُعد جامع ابن طولون نقطة تحول كبرى في تاريخ العمارة العالمية؛ فهو من أوائل المباني التي استخدمت <strong>"العقود المدببة"</strong> (Pointed Arches) قبل أن تظهر في الكاتدرائيات القوطية بأوروبا بمئات السنين. هذه العقود تحمل السقف بمتانة عالية وتضفي طابعاً من الرشاقة والارتفاع على الأروقة.
+                </p>
+                <p>
+                    تزين هذه العقود زخارف جصية دقيقة جداً تعتمد على الأشكال الهندسية والنباتية (الأرابيسك)، وهي أقدم أمثلة للزخارف الجصية في مصر، حيث تخلو تماماً من تصوير الكائنات الحية، التزاماً بالروح الإسلامية الخالصة.
+                </p>
+
+                <h2 id="courtyard">الصحن والفسقية والزيادات</h2>
+                <p>
+                    يتوسط الجامع صحن مربع مكشوف مساحته شاسعة، وفي مركزه تقع "الفسقية" أو "الفوارة" التي تعلوها قبة مرتفعة مبنية على أعمدة رخامية، وقد أُضيفت في العصر المملوكي (عهد السلطان لاجين) بعد احتراق الفسقية الأصلية.
+                </p>
+                <p>
+                    مما يميز المسجد أيضاً وجود <strong>"الزيادات"</strong>، وهي مساحات خالية تحيط بالجامع من ثلاث جهات، تعمل كعازل بين قدسية المسجد وصخب الأسواق والبيوت المحيطة به، مما يمنح المصلي والزائر هدوءاً نفسياً تاماً بمجرد تخطي الأبواب الخارجية.
+                </p>
+
+                <img src="https://egymonuments.gov.eg/media/1162/%D9%82%D8%A8%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%AD-%D9%88%D9%8A%D8%B8%D8%B1-%D8%AE%D9%84%D9%81%D8%A7-%D8%AC%D8%A7%D9%85%D8%B9-%D8%B7%D9%88%D9%84%D9%88%D9%86.jpg?crop=0.0000000000000002526374171591,0.0050906225374310462,0,0.05227371854784045&cropmode=percentage&width=645&height=423&rnd=134192626980000000" alt="صحن جامع ابن طولون">
+                <span class="block text-center text-sm text-slate-400 mt-2 mb-8">الصحن الفسيح والقبة التي تتوسطه، حيث تتجلى هيبة العمارة الإسلامية في أبسط وأقوى صورها.</span>
+
+                <h2 id="legacy">أسطورة جبل يشكر</h2>
+                <p>
+                    للمكان بُعد أسطوري غائر في القدم؛ حيث يعتقد البعض أن "جبل يشكر" الذي بُني عليه الجامع هو البقعة التي استقرت عليها "سفينة نوح" بعد الطوفان، وأن الله كلم موسى عليه السلام من فوق هذا الجبل. ورغم أنها قصص شعبية، إلا أنها تضفي هالة من القدسية والغموض على هذا المكان التاريخي.
+                </p>
+                <p>
+                    جامع أحمد بن طولون ليس مجرد دار للعبادة، بل هو قطعة من التاريخ العالمي، يجمع بين قوة الصمود وجمال الفن، ليبقى أحد أهم كنوز القاهرة التي لا تذبل شمسها أبداً.
+                </p>
+
+                <div class="mt-12 flex flex-wrap gap-3 border-t border-slate-200 dark:border-slate-800 pt-8">
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#جامع_ابن_طولون</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#عمارة_إسلامية</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#تراث_القاهرة</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#تاريخ_مصر</a>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer class="bg-[#0b1120] text-white pt-16 pb-8 border-t border-slate-800 mt-auto">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 text-center md:text-right">
+                <div>
+                    <h3 class="text-3xl font-heading font-black mb-4">عظمة وجلال <span class="text-secondary">مصر</span></h3>
+                    <p class="text-slate-400 leading-relaxed text-sm max-w-sm mx-auto md:mx-0">منصة مستقلة تهدف لتقديم محتوى عربي فاخر يجمع بين الأصالة والحداثة لإثراء الوعي الثقافي والتقني.</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <h4 class="font-heading font-bold text-lg mb-4">روابط سريعة</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li><a href="category.html" class="hover:text-secondary transition">التصنيفات</a></li>
+                        <li><a href="my-library.html" class="hover:text-secondary transition">مختاراتي</a></li>
+                        <li><a href="#" class="hover:text-secondary transition">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="flex flex-col items-center md:items-end">
+                    <h4 class="font-heading font-bold text-lg mb-4">تابعنا</h4>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-[#cca628] text-white flex items-center justify-center text-xl font-bold shadow-md">AH</div>
+                    <div class="text-right">
+                        <p class="text-lg font-bold text-slate-200">عمرو حمادة</p>
+                        <p class="text-xs text-slate-400">مطور ومصمم الواجهة</p>
+                    </div>
+                </div>
+                <div class="text-xs text-slate-400 text-center md:text-left">
+                    <p>© 2026 عظمة وجلال مصر. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById("reading-progress").style.width = scrolled + "%";
+        });
+
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+            themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+        }
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            if (htmlElement.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+                themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+            } else {
+                localStorage.setItem('theme', 'light');
+                themeToggle.innerHTML = '<i class="fa-solid fa-moon"></i>';
+            }
+        });
+
+        const bookmarkBtns = document.querySelectorAll('.bookmark-btn');
+        let savedArticles = JSON.parse(localStorage.getItem('savedArticles')) || [];
+
+        bookmarkBtns.forEach(btn => {
+            const articleId = btn.getAttribute('data-id');
+            if (savedArticles.some(article => article.id === articleId)) {
+                btn.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+            }
+
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const id = this.getAttribute('data-id');
+                const title = this.getAttribute('data-title');
+                const img = this.getAttribute('data-img');
+                const cat = this.getAttribute('data-cat');
+                const url = this.getAttribute('data-url');
+                
+                const index = savedArticles.findIndex(article => article.id === id);
+
+                if (index > -1) {
+                    savedArticles.splice(index, 1);
+                    this.innerHTML = '<i class="fa-regular fa-bookmark"></i>';
+                    alert('تم إزالة المقال من مختاراتك.');
+                } else {
+                    savedArticles.push({ id, title, img, cat, url });
+                    this.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+                    alert('تم حفظ المقال بنجاح في (مختاراتي).');
+                }
+                localStorage.setItem('savedArticles', JSON.stringify(savedArticles));
+            });
+        });
+    </script>
+</body>
+</html>

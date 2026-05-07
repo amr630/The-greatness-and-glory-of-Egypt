@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تاريخ فرعوني | عظمة وجلال مصر</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { primary: '#1e1b4b', secondary: '#eab308', darkbg: '#0f172a', cardbg: '#ffffff', carddark: '#1e293b' },
+                    fontFamily: { sans: ['IBM Plex Sans Arabic'], heading: ['Cairo'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f8fafc; transition: background-color 0.3s ease; }
+        .dark body { background-color: #0f172a; }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid #e2e8f0; }
+        .dark .glass-nav { background: rgba(15, 23, 42, 0.9); border-bottom: 1px solid #334155; }
+        .hover-scale img { transition: transform 0.7s ease; }
+        .hover-scale:hover img { transform: scale(1.1); }
+        .bookmark-btn { transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .bookmark-btn:active { transform: scale(0.8); }
+    </style>
+</head>
+<body class="text-slate-800 dark:text-slate-200 antialiased flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header class="glass-nav sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-heading font-black text-primary dark:text-white tracking-tight hover:opacity-80 transition">
+                عظمة وجلال مصر
+            </a>
+            <nav class="hidden md:flex items-center gap-6 font-heading font-bold text-sm">
+                <a href="index.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">الرئيسية</a>
+                <a href="category-pharaonic.html" class="text-secondary border-b-2 border-secondary pb-1">حضارة فرعونية</a>
+                <a href="category.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">قاهرة المعز</a>
+                <a href="category-heritage.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">تراث وفنون</a>
+                <a href="my-library.html" class="bg-primary text-white dark:bg-white dark:text-primary px-4 py-2 rounded-full hover:bg-secondary dark:hover:bg-secondary dark:hover:text-white transition flex items-center gap-2 shadow-md">
+                    <i class="fa-solid fa-bookmark"></i> مختاراتي
+                </a>
+            </nav>
+            <div class="flex items-center gap-4 text-slate-500 dark:text-slate-400">
+                <a href="search.html" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition"><i class="fa-solid fa-search"></i></a>
+                <button id="theme-toggle" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition"><i class="fa-solid fa-moon"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 lg:px-8 py-8 flex-1">
+        
+        <!-- Category Hero -->
+        <section class="relative rounded-[2rem] overflow-hidden mb-16 shadow-2xl min-h-[350px] flex items-center justify-center text-center">
+            <img src="https://scontent.fcai19-4.fna.fbcdn.net/v/t39.30808-6/480589479_1201529627998873_3851849030282204825_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=13d280&_nc_ohc=cA8rrBTFHC0Q7kNvwEcG4DS&_nc_oc=AdoBWIO7aaPNfvSD6i9_iCKsFKTuBtKUU-Z5m0eMopMYPL3BEjdK3DFnMzY6v1idD3M&_nc_zt=23&_nc_ht=scontent.fcai19-4.fna&_nc_gid=FmUu79Kroy00fp_qNga7Xw&_nc_ss=7b2a8&oh=00_Af5Av09h96I3JllxitKFrFi07-jk9v5uzcyr8rpFn8Ml4Q&oe=69FD6E0D" alt="تاريخ فرعوني" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-primary/80 dark:bg-darkbg/90"></div>
+            
+            <div class="relative z-10 p-8 max-w-3xl mx-auto text-white">
+                <h1 class="text-5xl md:text-6xl font-heading font-black mb-4">تاريخ <span class="text-secondary">فرعوني</span></h1>
+                <p class="text-slate-300 text-lg leading-relaxed">استكشف أعظم حضارة عرفتها البشرية. من أسرار التحنيط وبناء الأهرامات، إلى حكايات الملوك والملكات الذين حكموا وادي النيل.</p>
+            </div>
+        </section>
+
+        <!-- Breadcrumbs -->
+        <div class="mb-10 text-sm font-bold text-slate-400 border-b border-slate-200 dark:border-slate-800 pb-4">
+            <a href="index.html" class="hover:text-secondary">الرئيسية</a> 
+            <span class="mx-2">/</span> 
+            <span class="text-primary dark:text-white">تاريخ فرعوني</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+
+            <!-- مقال 1 (سقارة) -->
+            <article class="bg-cardbg dark:bg-carddark rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 dark:border-slate-800 hover-scale flex flex-col group">
+                <div class="h-52 overflow-hidden relative">
+                    <a href="article-saqqara.html"><img src="https://cdn.alweb.com/thumbs/egyptencyclopedia/article/fit710x532/%D9%87%D8%B1%D9%85-%D8%B3%D9%82%D8%A7%D8%B1%D8%A9-%D8%A3%D9%88-%D9%87%D8%B1%D9%85-%D8%B2%D9%88%D8%B3%D8%B1-%D8%A7%D8%B9%D8%B1%D9%81-%D8%A3%D9%83%D8%AB%D8%B1.jpg" alt="سقارة" class="w-full h-full object-cover"></a>
+                    <span class="absolute top-4 right-4 bg-white/90 dark:bg-slate-900/90 px-3 py-1 rounded-full text-xs font-bold text-secondary">اكتشافات</span>
+                </div>
+                <div class="p-6 flex flex-col flex-1">
+                    <h3 class="text-xl font-heading font-bold mb-3 text-primary dark:text-white group-hover:text-secondary transition"><a href="article-saqqara.html">أسرار سقارة: توابيت لم ترَ النور منذ 2500 عام</a></h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-6 line-clamp-2">اكتشافات حديثة تعيد كتابة تفاصيل طقوس الدفن في العصر المتأخر، وتكشف عن ورش تحنيط متكاملة أسفل رمال الجيزة.</p>
+                    
+                    <div class="mt-auto flex justify-between items-center border-t border-slate-100 dark:border-slate-700 pt-4">
+                        <a href="article-saqqara.html" class="text-sm font-bold text-primary dark:text-white hover:text-secondary transition">اقرأ المقال</a>
+                        <button class="bookmark-btn text-2xl text-slate-400 hover:text-secondary transition" data-id="phar-1" data-title="أسرار سقارة: توابيت لم ترَ النور منذ 2500 عام" data-img="https://cdn.alweb.com/thumbs/egyptencyclopedia/article/fit710x532/%D9%87%D8%B1%D9%85-%D8%B3%D9%82%D8%A7%D8%B1%D8%A9-%D8%A3%D9%88-%D9%87%D8%B1%D9%85-%D8%B2%D9%88%D8%B3%D8%B1-%D8%A7%D8%B9%D8%B1%D9%81-%D8%A3%D9%83%D8%AB%D8%B1.jpg" data-cat="تاريخ فرعوني" data-url="article-saqqara.html">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- مقال 2 (التحنيط) -->
+            <article class="bg-cardbg dark:bg-carddark rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 dark:border-slate-800 hover-scale flex flex-col group">
+                <div class="h-52 overflow-hidden relative">
+                    <a href="article-mummification.html"><img src="https://i.top4top.io/p_3775up3di1.png" alt="التحنيط" class="w-full h-full object-cover"></a>
+                    <span class="absolute top-4 right-4 bg-white/90 dark:bg-slate-900/90 px-3 py-1 rounded-full text-xs font-bold text-secondary">علوم فرعونية</span>
+                </div>
+                <div class="p-6 flex flex-col flex-1">
+                    <h3 class="text-xl font-heading font-bold mb-3 text-primary dark:text-white group-hover:text-secondary transition"><a href="article-mummification.html">سر التحنيط: كيف حفظ المصريون القدماء أجسادهم للخلود؟</a></h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-6 line-clamp-2">دراسة علمية مفصلة تكشف عن المواد الكيميائية والزيوت العطرية الدقيقة التي استخدمها الكهنة لحفظ المومياوات لآلاف السنين.</p>
+                    
+                    <div class="mt-auto flex justify-between items-center border-t border-slate-100 dark:border-slate-700 pt-4">
+                        <a href="article-mummification.html" class="text-sm font-bold text-primary dark:text-white hover:text-secondary transition">اقرأ المقال</a>
+                        <!-- تم تعديل الرابط هنا ليتطابق مع الصورة -->
+                        <button class="bookmark-btn text-2xl text-slate-400 hover:text-secondary transition" data-id="phar-2" data-title="سر التحنيط: كيف حفظ المصريون القدماء أجسادهم للخلود؟" data-img="https://i.top4top.io/p_3775up3di1.png" data-cat="تاريخ فرعوني" data-url="article-mummification.html">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- مقال 3 (الأهرامات) -->
+            <article class="bg-cardbg dark:bg-carddark rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 dark:border-slate-800 hover-scale flex flex-col group">
+                <div class="h-52 overflow-hidden relative">
+                    <a href="article-pyramids.html"><img src="https://h.top4top.io/p_37755cen31.png" alt="الأهرامات" class="w-full h-full object-cover"></a>
+                    <span class="absolute top-4 right-4 bg-white/90 dark:bg-slate-900/90 px-3 py-1 rounded-full text-xs font-bold text-secondary">هندسة معمارية</span>
+                </div>
+                <div class="p-6 flex flex-col flex-1">
+                    <h3 class="text-xl font-heading font-bold mb-3 text-primary dark:text-white group-hover:text-secondary transition"><a href="article-pyramids.html">لغز بناء الأهرامات: هل اقترب العلم من فك الشفرة؟</a></h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-6 line-clamp-2">بين المنحدرات الطينية ونظريات المياه، نستعرض أحدث الأبحاث حول التقنية الهندسية التي مكنت الفراعنة من رفع أطنان الحجارة.</p>
+                    
+                    <div class="mt-auto flex justify-between items-center border-t border-slate-100 dark:border-slate-700 pt-4">
+                        <a href="article-pyramids.html" class="text-sm font-bold text-primary dark:text-white hover:text-secondary transition">اقرأ المقال</a>
+                        <!-- تم تعديل الرابط هنا ليتطابق مع الصورة -->
+                        <button class="bookmark-btn text-2xl text-slate-400 hover:text-secondary transition" data-id="phar-3" data-title="لغز بناء الأهرامات: هل اقترب العلم من فك الشفرة؟" data-img="https://h.top4top.io/p_37755cen31.png" data-cat="تاريخ فرعوني" data-url="article-pyramids.html">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- مقال 4 (معبد الكرنك) -->
+            <article class="bg-cardbg dark:bg-carddark rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 dark:border-slate-800 hover-scale flex flex-col group">
+                <div class="h-52 overflow-hidden relative">
+                    <a href="article-karnak.html"><img src="https://img.youm7.com/large/20240311092106216.jpg" alt="معبد الكرنك" class="w-full h-full object-cover"></a>
+                    <span class="absolute top-4 right-4 bg-white/90 dark:bg-slate-900/90 px-3 py-1 rounded-full text-xs font-bold text-secondary">معابد</span>
+                </div>
+                <div class="p-6 flex flex-col flex-1">
+                    <h3 class="text-xl font-heading font-bold mb-3 text-primary dark:text-white group-hover:text-secondary transition"><a href="article-karnak.html">معبد الكرنك: أعظم وأضخم دار عبادة في التاريخ القديم</a></h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-6 line-clamp-2">جولة في قاعة الأعمدة الكبرى وأسرار البحيرة المقدسة التي لم تجف مياهها قط منذ آلاف السنين في قلب مدينة الأقصر.</p>
+                    
+                    <div class="mt-auto flex justify-between items-center border-t border-slate-100 dark:border-slate-700 pt-4">
+                        <a href="article-karnak.html" class="text-sm font-bold text-primary dark:text-white hover:text-secondary transition">اقرأ المقال</a>
+                        <button class="bookmark-btn text-2xl text-slate-400 hover:text-secondary transition" data-id="phar-4" data-title="معبد الكرنك: أعظم وأضخم دار عبادة في التاريخ القديم" data-img="https://img.youm7.com/large/20240311092106216.jpg" data-cat="تاريخ فرعوني" data-url="article-karnak.html">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- مقال 5 (حتشبسوت) -->
+            <article class="bg-cardbg dark:bg-carddark rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 dark:border-slate-800 hover-scale flex flex-col group">
+                <div class="h-52 overflow-hidden relative">
+                    <a href="article-hatshepsut.html"><img src="https://static.hiamag.com/styles/1000x1000/public/2025-10/%D8%B5%D9%88%D8%B1%D8%A9%20%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9%20%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA%20%D9%82%D8%A7%D8%A6%D8%AF%D8%A9%20%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%88%D9%8A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D9%83%D9%81%D8%A7%D8%AD%D9%87%D8%A7%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%20%D9%85%D9%86%20%D9%85%D9%86%D9%91%D8%A8%D8%B1%D9%87%D9%8A.jpg?h=93fa4828" alt="حتشبسوت" class="w-full h-full object-cover"></a>
+                    <span class="absolute top-4 right-4 bg-white/90 dark:bg-slate-900/90 px-3 py-1 rounded-full text-xs font-bold text-secondary">شخصيات خالدة</span>
+                </div>
+                <div class="p-6 flex flex-col flex-1">
+                    <h3 class="text-xl font-heading font-bold mb-3 text-primary dark:text-white group-hover:text-secondary transition"><a href="article-hatshepsut.html">حتشبسوت: الملكة التي حكمت مصر بقبضة من ذهب</a></h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-6 line-clamp-2">كيف تمكنت امرأة من اعتلاء عرش مصر وتدشين عصر من الرخاء الاقتصادي والتجاري، وما سر معبدها الفريد بالدير البحري؟</p>
+                    
+                    <div class="mt-auto flex justify-between items-center border-t border-slate-100 dark:border-slate-700 pt-4">
+                        <a href="article-hatshepsut.html" class="text-sm font-bold text-primary dark:text-white hover:text-secondary transition">اقرأ المقال</a>
+                        <button class="bookmark-btn text-2xl text-slate-400 hover:text-secondary transition" data-id="phar-5" data-title="حتشبسوت: الملكة التي حكمت مصر بقبضة من ذهب" data-img="https://static.hiamag.com/styles/1000x1000/public/2025-10/%D8%B5%D9%88%D8%B1%D8%A9%20%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9%20%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA%20%D9%82%D8%A7%D8%A6%D8%AF%D8%A9%20%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%88%D9%8A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D9%83%D9%81%D8%A7%D8%AD%D9%87%D8%A7%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%20%D9%85%D9%86%20%D9%85%D9%86%D9%91%D8%A8%D8%B1%D9%87%D9%8A.jpg?h=93fa4828" data-cat="تاريخ فرعوني" data-url="article-hatshepsut.html">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- مقال 6 (بلاد بونت) -->
+            <article class="bg-cardbg dark:bg-carddark rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 dark:border-slate-800 hover-scale flex flex-col group">
+                <div class="h-52 overflow-hidden relative">
+                    <a href="article-punt.html"><img src="https://images.unsplash.com/photo-1553913861-c0fddf2619ee?auto=format&fit=crop&w=800&q=80" alt="نهر النيل" class="w-full h-full object-cover"></a>
+                    <span class="absolute top-4 right-4 bg-white/90 dark:bg-slate-900/90 px-3 py-1 rounded-full text-xs font-bold text-secondary">تجارة واقتصاد</span>
+                </div>
+                <div class="p-6 flex flex-col flex-1">
+                    <h3 class="text-xl font-heading font-bold mb-3 text-primary dark:text-white group-hover:text-secondary transition"><a href="article-punt.html">التجارة في مصر القديمة: أسرار رحلات بلاد بونت</a></h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-6 line-clamp-2">توثيق لأولى البعثات التجارية الكبرى في التاريخ، وكيف استخدم المصريون النيل والبحر الأحمر لاستيراد البخور والأخشاب النادرة.</p>
+                    
+                    <div class="mt-auto flex justify-between items-center border-t border-slate-100 dark:border-slate-700 pt-4">
+                        <a href="article-punt.html" class="text-sm font-bold text-primary dark:text-white hover:text-secondary transition">اقرأ المقال</a>
+                        <button class="bookmark-btn text-2xl text-slate-400 hover:text-secondary transition" data-id="phar-6" data-title="التجارة في مصر القديمة: أسرار رحلات بلاد بونت" data-img="https://images.unsplash.com/photo-1553913861-c0fddf2619ee?auto=format&fit=crop&w=800&q=80" data-cat="تاريخ فرعوني" data-url="article-punt.html">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="flex justify-center mb-16">
+            <div class="flex gap-2">
+                <span class="w-12 h-12 flex items-center justify-center rounded-full bg-secondary text-primary font-bold shadow-md">1</span>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="bg-[#0b1120] text-white pt-16 pb-8 border-t border-slate-800 mt-auto">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 text-center md:text-right">
+                
+                <div>
+                    <h3 class="text-3xl font-heading font-black mb-4">عظمة وجلال <span class="text-secondary">مصر</span></h3>
+                    <p class="text-slate-400 leading-relaxed text-sm max-w-sm mx-auto md:mx-0">منصة مستقلة تهدف لتقديم محتوى عربي فاخر يجمع بين الأصالة والحداثة لإثراء الوعي الثقافي والتقني.</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <h4 class="font-heading font-bold text-lg mb-4">روابط سريعة</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li><a href="category.html" class="hover:text-secondary transition">التصنيفات</a></li>
+                        <li><a href="about.html" class="hover:text-secondary transition">من نحن</a></li>
+                        <li><a href="contact.html" class="hover:text-secondary transition">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col items-center md:items-end">
+                    <h4 class="font-heading font-bold text-lg mb-4">تابعنا</h4>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-[#cca628] text-white flex items-center justify-center text-xl font-bold shadow-md">
+                        AH
+                    </div>
+                    <div class="text-right">
+                        <p class="text-lg font-bold text-slate-200">عمرو حمادة</p>
+                        <p class="text-xs text-slate-400">مطور ومصمم الواجهة</p>
+                    </div>
+                </div>
+
+                <div class="text-xs text-slate-400 text-center md:text-left">
+                    <p>© 2026 عظمة وجلال مصر. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- سكربتات -->
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+            themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+        }
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            if (htmlElement.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+                themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+            } else {
+                localStorage.setItem('theme', 'light');
+                themeToggle.innerHTML = '<i class="fa-solid fa-moon"></i>';
+            }
+        });
+
+        const bookmarkBtns = document.querySelectorAll('.bookmark-btn');
+        let savedArticles = JSON.parse(localStorage.getItem('savedArticles')) || [];
+
+        bookmarkBtns.forEach(btn => {
+            const articleId = btn.getAttribute('data-id');
+            if (savedArticles.some(article => article.id === articleId)) {
+                btn.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+            }
+
+            btn.addEventListener('click', function(e) {
+                e.preventDefault(); 
+                const id = this.getAttribute('data-id');
+                const title = this.getAttribute('data-title');
+                const img = this.getAttribute('data-img');
+                const cat = this.getAttribute('data-cat');
+                const url = this.getAttribute('data-url');
+                const icon = this.querySelector('i');
+
+                const index = savedArticles.findIndex(article => article.id === id);
+
+                if (index > -1) {
+                    savedArticles.splice(index, 1);
+                    icon.classList.replace('fa-solid', 'fa-regular');
+                    icon.classList.remove('text-secondary');
+                    alert('تم إزالة المقال من مختاراتك.');
+                } else {
+                    savedArticles.push({ id, title, img, cat, url });
+                    icon.classList.replace('fa-regular', 'fa-solid');
+                    icon.classList.add('text-secondary');
+                    alert('تم حفظ المقال بنجاح في (مختاراتي). يمكنك العودة إليه لاحقاً.');
+                }
+                localStorage.setItem('savedArticles', JSON.stringify(savedArticles));
+            });
+        });
+    </script>
+</body>
+</html>

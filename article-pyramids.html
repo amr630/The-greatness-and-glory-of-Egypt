@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لغز بناء الأهرامات: هل اقترب العلم من فك الشفرة؟ | عظمة وجلال مصر</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { primary: '#0f172a', secondary: '#eab308', darkbg: '#020617', cardbg: '#ffffff', carddark: '#1e293b' },
+                    fontFamily: { sans: ['IBM Plex Sans Arabic'], heading: ['Cairo'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f8fafc; transition: background-color 0.3s ease; }
+        .dark body { background-color: #0f172a; }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid #e2e8f0; }
+        .dark .glass-nav { background: rgba(15, 23, 42, 0.9); border-bottom: 1px solid #334155; }
+        
+        /* مؤشر تقدم القراءة */
+        #reading-progress { position: fixed; top: 0; left: 0; height: 4px; background: #eab308; z-index: 1000; width: 0%; transition: width 0.1s ease-out; }
+        
+        /* تنسيقات المقال الطويل */
+        .prose p { margin-bottom: 2rem; font-size: 1.15rem; line-height: 2.2; color: #475569; }
+        .dark .prose p { color: #cbd5e1; }
+        .prose h2 { font-family: 'Cairo', sans-serif; color: #0f172a; margin-top: 3.5rem; margin-bottom: 1.5rem; font-size: 2rem; font-weight: 900; position: relative; padding-right: 1rem; border-right: 4px solid #eab308; }
+        .dark .prose h2 { color: #f8fafc; }
+        .prose ul { margin-bottom: 2rem; list-style-type: none; padding-right: 1rem; }
+        .prose ul li { position: relative; padding-right: 1.5rem; margin-bottom: 1rem; color: #475569; font-size: 1.15rem; }
+        .dark .prose ul li { color: #cbd5e1; }
+        .prose ul li::before { content: "\f100"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; right: 0; color: #eab308; }
+        .prose img { border-radius: 1.5rem; margin: 3rem 0; width: 100%; box-shadow: 0 10px 30px -10px rgba(0,0,0,0.15); }
+        .drop-cap:first-letter { float: right; font-size: 4rem; line-height: 0.8; margin-left: 0.75rem; color: #eab308; font-family: 'Cairo', sans-serif; font-weight: 900; padding-top: 0.5rem; }
+    </style>
+</head>
+<body class="text-slate-800 dark:text-slate-200 antialiased flex flex-col min-h-screen relative">
+
+    <!-- شريط تقدم القراءة -->
+    <div id="reading-progress"></div>
+
+    <!-- Header -->
+    <header class="glass-nav sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-heading font-black text-primary dark:text-white tracking-tight hover:opacity-80 transition">
+                عظمة وجلال مصر
+            </a>
+            <nav class="hidden md:flex items-center gap-6 font-heading font-bold text-sm">
+                <a href="index.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">الرئيسية</a>
+                <a href="category-pharaonic.html" class="text-secondary border-b-2 border-secondary pb-1">حضارة فرعونية</a>
+                <a href="category.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">تراث وفنون</a>
+                <a href="category.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">سياحة وسفر</a>
+                <a href="my-library.html" class="bg-primary text-white dark:bg-white dark:text-primary px-4 py-2 rounded-full hover:bg-secondary dark:hover:bg-secondary dark:hover:text-white transition flex items-center gap-2 shadow-md">
+                    <i class="fa-solid fa-bookmark"></i> مختاراتي
+                </a>
+            </nav>
+            <div class="flex items-center gap-4 text-slate-500 dark:text-slate-400">
+                <button id="theme-toggle" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition"><i class="fa-solid fa-moon"></i></button>
+                <a href="category-pharaonic.html" class="hidden md:flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 w-10 h-10 hover:text-secondary transition"><i class="fa-solid fa-arrow-left"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 lg:px-8 py-10 flex-1">
+        
+        <!-- مسار التنقل (Breadcrumbs) -->
+        <nav class="text-sm font-bold text-slate-400 mb-8">
+            <a href="index.html" class="hover:text-secondary">الرئيسية</a> 
+            <span class="mx-2">/</span> 
+            <a href="category-pharaonic.html" class="hover:text-secondary">تاريخ فرعوني</a> 
+            <span class="mx-2">/</span> 
+            <span class="text-primary dark:text-white">لغز بناء الأهرامات</span>
+        </nav>
+
+        <!-- عنوان المقال ومعلوماته -->
+        <header class="max-w-4xl mx-auto text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-heading font-black text-primary dark:text-white mb-6 leading-[1.3]">لغز بناء الأهرامات: هل اقترب العلم من فك الشفرة؟</h1>
+            <p class="text-xl text-slate-500 mb-8">بين المنحدرات الطينية ونظريات المياه، نستعرض أحدث الأبحاث حول التقنية الهندسية التي مكنت الفراعنة من رفع أطنان الحجارة.</p>
+            
+            <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-bold text-slate-500">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-compass-drafting text-secondary"></i>
+                    <span>تحليل هندسي وتاريخي</span>
+                </div>
+                <div class="w-1 h-1 bg-slate-300 rounded-full"></div>
+                <div><i class="fa-regular fa-calendar ml-1"></i> 5 مايو 2026</div>
+                <div class="w-1 h-1 bg-slate-300 rounded-full"></div>
+                <div><i class="fa-regular fa-clock ml-1"></i> 18 دقيقة قراءة</div>
+            </div>
+        </header>
+
+        <!-- الصورة الرئيسية للمقال -->
+        <div class="max-w-6xl mx-auto mb-16 rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl relative h-[400px] md:h-[600px]">
+            <img src="https://h.top4top.io/p_37755cen31.png" alt="أهرامات الجيزة" class="w-full h-full object-cover">
+            <!-- زر حفظ المقال (عائم على الصورة) -->
+            <button class="bookmark-btn absolute top-6 right-6 bg-white/90 dark:bg-slate-900/90 w-12 h-12 flex items-center justify-center rounded-full text-slate-400 hover:text-secondary shadow-lg backdrop-blur-sm text-xl z-10" 
+                    data-id="phar-3" 
+                    data-title="لغز بناء الأهرامات: هل اقترب العلم من فك الشفرة؟" 
+                    data-img="https://h.top4top.io/p_37755cen31.png" 
+                    data-cat="تاريخ فرعوني" 
+                    data-url="article-pyramids.html" 
+                    title="حفظ المقال">
+                <i class="fa-regular fa-bookmark"></i>
+            </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-7xl mx-auto">
+            
+            <!-- القائمة الجانبية (الفهرس الثابت + المشاركة) -->
+            <aside class="hidden lg:block lg:col-span-3">
+                <div class="sticky top-28 bg-white dark:bg-carddark p-6 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-800">
+                    <h3 class="font-heading font-black text-xl text-primary dark:text-white mb-6 border-b border-slate-100 dark:border-slate-800 pb-4">محتويات المقال</h3>
+                    <ul class="space-y-4 text-sm font-bold text-slate-500">
+                        <li><a href="#intro" class="hover:text-secondary transition block">المعجزة الوحيدة الباقية</a></li>
+                        <li><a href="#numbers" class="hover:text-secondary transition block">هرم خوفو: أرقام تحبس الأنفاس</a></li>
+                        <li><a href="#how" class="hover:text-secondary transition block">كيف رُفعت الحجارة؟ (أحدث النظريات)</a></li>
+                        <li><a href="#workers" class="hover:text-secondary transition block">مدينة العمال: بناة وليسوا عبيداً</a></li>
+                        <li><a href="#stars" class="hover:text-secondary transition block">الارتباط الفلكي وحزام أوريون</a></li>
+                    </ul>
+                    
+                    <!-- صندوق مشاركة -->
+                    <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-800 text-center">
+                        <p class="text-xs font-bold text-slate-400 mb-3">شارك الاكتشاف:</p>
+                        <div class="flex justify-center gap-2">
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#1877F2] hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></button>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#1DA1F2] hover:text-white transition"><i class="fa-brands fa-twitter"></i></button>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#25D366] hover:text-white transition"><i class="fa-brands fa-whatsapp"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- محتوى المقال الفعلي -->
+            <article class="lg:col-span-9 prose max-w-none">
+                
+                <p id="intro" class="drop-cap">
+                    تعد أهرامات الجيزة، وعلى رأسها الهرم الأكبر للملك خوفو، لغزاً مستعصياً على الحل عبر آلاف السنين. فبينما اندثرت عجائب الدنيا السبع القديمة واحدة تلو الأخرى، ظل الهرم الأكبر واقفاً بشموخ، يتحدى الزمن والزلازل وعوامل التعرية، ليحكي قصة حضارة بلغت من الرقي الهندسي والفلكي ما لا يزال العلم الحديث يجهد لتفسيره وتقليده.
+                </p>
+
+                <p>
+                    على مر العصور، تساءل الرحالة والمؤرخون والعلماء: كيف تمكن شعب في العصر البرونزي، لا يمتلك آلات حديثة أو رافعات هيدروليكية، من رفع ملايين الأطنان من الحجارة بدقة متناهية إلى ارتفاعات شاهقة؟ الإجابة لا تكمن في السحر أو الكائنات الفضائية كما تروج بعض الأساطير، بل تكمن في عبقرية التنظيم، وإتقان الرياضيات، والإرادة الوطنية.
+                </p>
+
+                <h2 id="numbers">هرم خوفو: أرقام تحبس الأنفاس</h2>
+                <p>
+                    لفهم حجم الإنجاز، يجب أن ننظر إلى الأرقام. يتكون الهرم الأكبر من حوالي <strong>2.3 مليون كتلة حجرية</strong>، يتراوح وزن الواحدة منها بين 2.5 طن وتصل في بعض الأحيان إلى 15 طناً. أما الغرانيت الأحمر المستخدم في سقف حجرة الملك، فيصل وزن الكتلة الواحدة إلى 50 طناً، وقد جُلبت هذه الكتل العملاقة من محاجر أسوان على بُعد أكثر من 800 كيلومتر عبر نهر النيل.
+                </p>
+                
+                <ul>
+                    <li><strong>الارتفاع الأصلي:</strong> بلغ 146.6 متراً، وظل أعلى بناء من صُنع الإنسان على وجه الأرض لمدة 3800 عام متواصلة.</li>
+                    <li><strong>الدقة الهندسية:</strong> جوانب الهرم تواجه الجهات الأصلية الأربع (الشمال، الجنوب، الشرق، الغرب) بدقة مذهلة لا تتعدى نسبة الخطأ فيها 0.05 درجة.</li>
+                    <li><strong>تسوية القاعدة:</strong> قاعدة الهرم التي تغطي مساحة 13 فداناً تم تسويتها بشكل مثالي بحيث لا يتجاوز فارق الارتفاع بين زواياها بضعة سنتيمترات فقط.</li>
+                </ul>
+
+                <img src="https://www.iijazforum.org/wp-content/uploads/2014/01/clip_image398.jpg" alt="تفاصيل الحجارة في الهرم">
+                <span class="block text-center text-sm text-slate-400 mt-2 mb-8">صورة توضح دقة رص الأحجار، حيث لا يمكنك إدخال شفرة حلاقة بين صخرتين متجاورتين.</span>
+
+                <blockquote class="border-r-8 border-secondary pr-8 my-12 py-6 bg-slate-50 dark:bg-carddark rounded-l-3xl shadow-sm text-center md:text-right">
+                    <p class="text-2xl md:text-3xl font-heading font-black text-primary dark:text-white leading-relaxed italic mb-0">
+                        "ليس الهرم مجرد مقبرة عملاقة، بل هو تجسيد للمشروع القومي المصري الذي وحّد الشعب بأسره تحت هدف واحد: الخلود عبر العلم والعمل الجاد."
+                    </p>
+                </blockquote>
+
+                <h2 id="how">كيف رُفعت الحجارة؟ (أحدث النظريات العلمية)</h2>
+                <p>
+                    هذا هو السؤال الأهم. استبعد العلماء تماماً فكرة الرفع المباشر. النظرية الأكثر قبولاً اليوم هي نظرية <strong>"المنحدرات"</strong>. يعتقد علماء الآثار أن المصريين القدماء قاموا ببناء منحدرات ضخمة من الطوب اللبن والرمال لسحب الحجارة على زلاجات خشبية.
+                </p>
+                <p>
+                    ولكن كيف شكلوا هذا المنحدر؟ يعتقد المهندس الفرنسي "جان بيير هودان" بوجود <strong>"منحدر داخلي حلزوني"</strong>. ووفقاً لنظريته، تم بناء الثلث الأول من الهرم باستخدام منحدر خارجي مستقيم، ثم تم استكمال بناء باقي الهرم من الداخل عبر ممرات حلزونية مدمجة في جسم الهرم نفسه، وهو ما يفسر عدم وجود بقايا لمنحدرات خارجية عملاقة توازي حجم الهرم.
+                </p>
+                <p>
+                    اكتشافات حديثة في عام 2018 بمنطقة "حاتنوب" بالصحراء الشرقية كشفت عن نظام منحدر حاد به ثقوب للأوتاد الخشبية. هذا النظام يرجح استخدام المصريين لتقنية تشبه "البكرات" لتقسيم الجهد ومضاعفة قوة السحب البشري، مما يسمح بسحب كتل أثقل بزوايا شديدة الانحدار.
+                </p>
+
+                <h2 id="workers">مدينة العمال: بناة وليسوا عبيداً</h2>
+                <p>
+                    صحح علم الآثار الحديث الأسطورة التي روجت لها هوليوود بأن الأهرامات بُنيت بسخرة العبيد وتعرّضهم للجلد. فقد كشفت حفائر عالم الآثار المصري "زاهي حواس" و"مارك لينر" عن <strong>"مدينة العمال"</strong> بالهضبة. 
+                </p>
+                <p>
+                    أظهرت الحفريات أن هذه المدينة كانت تضم مساكن، مخابز ضخمة، معامل لتمليح الأسماك واللحوم، ومقابر خاصة للعمال. تحليل الهياكل العظمية أثبت أن العمال تلقوا رعاية طبية متقدمة شملت جراحات ناجحة لرد الكسور. هؤلاء العمال كانوا فلاحين مصريين أتوا من الصعيد والدلتا للعمل في "المشروع القومي" خلال مواسم فيضان النيل (حيث تتوقف الزراعة)، وكانوا يتقاضون أجوراً ويتكفل القصر الملكي بإطعامهم ورعايتهم بالكامل.
+                </p>
+
+                <img src="https://scontent.fcai19-4.fna.fbcdn.net/v/t39.30808-6/575113894_1312697390875451_9117292559118493036_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=7b2446&_nc_ohc=r72X2yXswwAQ7kNvwE3yd0D&_nc_oc=AdoRULCWXqlEby84hvWS6BFykLIIVkl7iB_ESZhrf3VVI9mv-_jwWmT8wjBd7ZNL3VU&_nc_zt=23&_nc_ht=scontent.fcai19-4.fna&_nc_gid=hVJFQujMdg09kZ4z6-NaHQ&_nc_ss=7b2a8&oh=00_Af63Ychzk2foILOYPRkR3iymPGe1gWETd1d_G7Lonyk9Og&oe=69FD5BE9" alt="الهرم والنجوم">
+                <span class="block text-center text-sm text-slate-400 mt-2 mb-8">يُعتقد أن الممرات الداخلية للهرم صُممت لترصد نجوماً محددة في السماء الشمالية والجنوبية.</span>
+
+                <h2 id="stars">الارتباط الفلكي وحزام أوريون</h2>
+                <p>
+                    لا تنتهي ألغاز الهرم عند الحجارة فقط، بل تمتد إلى السماء. لاحظ المهندس "روبرت بوفال" في تسعينيات القرن الماضي نظرية تُعرف بـ <strong>"ارتباط أوريون" (Orion Correlation Theory)</strong>، والتي تقترح أن التوزيع الجغرافي لأهرامات الجيزة الثلاثة (خوفو، خفرع، منكاورع) يتطابق بشكل هندسي مذهل مع النجوم الثلاثة في حزام كوكبة الجبار (أوريون).
+                </p>
+                <p>
+                    بالإضافة إلى ذلك، فإن "ممرات التهوية" الموجودة في حجرة الملك وحجرة الملكة مصممة بحيث تصوب بدقة نحو نجوم محددة (مثل نجم الشعرى اليمانية، ونجم القطب الشمالي آنذاك). بالنسبة للمصري القديم، لم تكن هذه مجرد هندسة، بل كانت "بوابة عبور" لروح الفرعون لتلتحق بالآلهة في سماء الليل.
+                </p>
+                <p>
+                    ستظل الأهرامات صامدة، وسيظل العلم يحاول فك شفراتها موسماً تلو الآخر، لتبقى الدليل القاطع على أن العقل البشري، عندما يتسلح بالمعرفة والتنظيم، قادر على صنع المعجزات.
+                </p>
+
+                <!-- Tags / الكلمات المفتاحية -->
+                <div class="mt-12 flex flex-wrap gap-3 border-t border-slate-200 dark:border-slate-800 pt-8">
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#الأهرامات</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#خوفو</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#هندسة_فرعونية</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#عجائب_الدنيا</a>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- الفوتر مع التوقيع الدائري -->
+    <footer class="bg-[#0b1120] text-white pt-16 pb-8 border-t border-slate-800 mt-auto">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 text-center md:text-right">
+                
+                <div>
+                    <h3 class="text-3xl font-heading font-black mb-4">عظمة وجلال <span class="text-secondary">مصر</span></h3>
+                    <p class="text-slate-400 leading-relaxed text-sm max-w-sm mx-auto md:mx-0">منصة مستقلة تهدف لتقديم محتوى عربي فاخر يجمع بين الأصالة والحداثة لإثراء الوعي الثقافي والتقني.</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <h4 class="font-heading font-bold text-lg mb-4">روابط سريعة</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li><a href="category.html" class="hover:text-secondary transition">التصنيفات</a></li>
+                        <li><a href="my-library.html" class="hover:text-secondary transition">مختاراتي</a></li>
+                        <li><a href="#" class="hover:text-secondary transition">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col items-center md:items-end">
+                    <h4 class="font-heading font-bold text-lg mb-4">تابعنا</h4>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md">FB</a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md">X</a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md">IG</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- التوقيع (Avatar) -->
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-[#cca628] text-white flex items-center justify-center text-xl font-bold shadow-md">AH</div>
+                    <div class="text-right">
+                        <p class="text-lg font-bold text-slate-200">عمرو حمادة</p>
+                        <p class="text-xs text-slate-400">مطور ومصمم الواجهة</p>
+                    </div>
+                </div>
+                <div class="text-xs text-slate-400 text-center md:text-left">
+                    <p>© 2026 عظمة وجلال مصر. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- سكربتات (مؤشر القراءة + الوضع الليلي + الحفظ) -->
+    <script>
+        // 1. مؤشر تقدم القراءة
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById("reading-progress").style.width = scrolled + "%";
+        });
+
+        // 2. الوضع الليلي
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+            themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+        }
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            if (htmlElement.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+                themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+            } else {
+                localStorage.setItem('theme', 'light');
+                themeToggle.innerHTML = '<i class="fa-solid fa-moon"></i>';
+            }
+        });
+
+        // 3. نظام حفظ المقالات (متصل بمختاراتي)
+        const bookmarkBtns = document.querySelectorAll('.bookmark-btn');
+        let savedArticles = JSON.parse(localStorage.getItem('savedArticles')) || [];
+
+        bookmarkBtns.forEach(btn => {
+            const articleId = btn.getAttribute('data-id');
+            // إذا كان المقال محفوظاً مسبقاً، اجعل الزر باللون الذهبي
+            if (savedArticles.some(article => article.id === articleId)) {
+                btn.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+            }
+
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const id = this.getAttribute('data-id');
+                const title = this.getAttribute('data-title');
+                const img = this.getAttribute('data-img');
+                const cat = this.getAttribute('data-cat');
+                const url = this.getAttribute('data-url');
+                
+                const index = savedArticles.findIndex(article => article.id === id);
+
+                if (index > -1) {
+                    savedArticles.splice(index, 1);
+                    this.innerHTML = '<i class="fa-regular fa-bookmark"></i>';
+                    alert('تم إزالة المقال من مختاراتك.');
+                } else {
+                    savedArticles.push({ id, title, img, cat, url });
+                    this.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+                    alert('تم حفظ المقال بنجاح في (مختاراتي). يمكنك العودة إليه لاحقاً.');
+                }
+                localStorage.setItem('savedArticles', JSON.stringify(savedArticles));
+            });
+        });
+    </script>
+</body>
+</html>

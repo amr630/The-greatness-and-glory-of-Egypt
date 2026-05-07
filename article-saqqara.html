@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هرم زوسر المدرج: عبقرية إمحوتب وأول بناء حجري في التاريخ | عظمة وجلال مصر</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { primary: '#1e1b4b', secondary: '#eab308', darkbg: '#0f172a', cardbg: '#ffffff', carddark: '#1e293b' },
+                    fontFamily: { sans: ['IBM Plex Sans Arabic'], heading: ['Cairo'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f8fafc; transition: background-color 0.3s ease; }
+        .dark body { background-color: #0f172a; }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid #e2e8f0; }
+        .dark .glass-nav { background: rgba(15, 23, 42, 0.9); border-bottom: 1px solid #334155; }
+        
+        /* مؤشر تقدم القراءة */
+        #reading-progress { position: fixed; top: 0; left: 0; height: 4px; background: #eab308; z-index: 1000; width: 0%; transition: width 0.1s ease-out; }
+        
+        /* تنسيقات المقال الطويل (الموسوعي) */
+        .prose p { margin-bottom: 2rem; font-size: 1.15rem; line-height: 2.2; color: #475569; }
+        .dark .prose p { color: #cbd5e1; }
+        .prose h2 { font-family: 'Cairo', sans-serif; color: #1e1b4b; margin-top: 4rem; margin-bottom: 1.5rem; font-size: 2.2rem; font-weight: 900; position: relative; padding-right: 1.5rem; border-right: 5px solid #eab308; }
+        .dark .prose h2 { color: #f8fafc; }
+        .prose h3 { font-family: 'Cairo', sans-serif; color: #1e1b4b; margin-top: 2rem; margin-bottom: 1rem; font-size: 1.5rem; font-weight: 800; }
+        .dark .prose h3 { color: #eab308; }
+        .prose img { border-radius: 1.5rem; margin: 3rem 0 1rem 0; width: 100%; box-shadow: 0 10px 30px -10px rgba(0,0,0,0.15); }
+        .drop-cap:first-letter { float: right; font-size: 4.5rem; line-height: 0.8; margin-left: 1rem; color: #eab308; font-family: 'Cairo', sans-serif; font-weight: 900; padding-top: 0.5rem; }
+    </style>
+</head>
+<body class="text-slate-800 dark:text-slate-200 antialiased flex flex-col min-h-screen relative">
+
+    <!-- شريط تقدم القراءة -->
+    <div id="reading-progress"></div>
+
+    <!-- Header -->
+    <header class="glass-nav sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-heading font-black text-primary dark:text-white tracking-tight hover:opacity-80 transition">
+                عظمة وجلال مصر
+            </a>
+            <nav class="hidden md:flex items-center gap-6 font-heading font-bold text-sm">
+                <a href="index.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">الرئيسية</a>
+                <a href="category-pharaonic.html" class="text-secondary border-b-2 border-secondary pb-1">حضارة فرعونية</a>
+                <a href="category.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">تراث وفنون</a>
+                <a href="my-library.html" class="bg-primary text-white dark:bg-white dark:text-primary px-4 py-2 rounded-full hover:bg-secondary dark:hover:bg-secondary dark:hover:text-white transition flex items-center gap-2 shadow-md">
+                    <i class="fa-solid fa-bookmark"></i> مختاراتي
+                </a>
+            </nav>
+            <div class="flex items-center gap-4 text-slate-500 dark:text-slate-400">
+                <button id="theme-toggle" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition"><i class="fa-solid fa-moon"></i></button>
+                <a href="category-pharaonic.html" class="hidden md:flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 w-10 h-10 hover:text-secondary transition" title="العودة للقسم"><i class="fa-solid fa-arrow-left"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 lg:px-8 py-10 flex-1">
+        
+        <!-- مسار التنقل -->
+        <nav class="text-sm font-bold text-slate-400 mb-8">
+            <a href="index.html" class="hover:text-secondary">الرئيسية</a> 
+            <span class="mx-2">/</span> 
+            <a href="category-pharaonic.html" class="hover:text-secondary">تاريخ فرعوني</a> 
+            <span class="mx-2">/</span> 
+            <span class="text-primary dark:text-white">هرم سقارة المدرج</span>
+        </nav>
+
+        <!-- عنوان المقال الموسوعي -->
+        <header class="max-w-5xl mx-auto text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-heading font-black text-primary dark:text-white mb-6 leading-[1.3]">هرم زوسر المدرج: عبقرية إمحوتب وأول بناء حجري في التاريخ</h1>
+            <p class="text-xl text-slate-500 mb-8 max-w-3xl mx-auto leading-relaxed">أيقونة العمارة المصرية القديمة التي غيرت مفاهيم البناء إلى الأبد. تعرف بالتفصيل على تاريخ البناء، هندسة المصاطب، والشبكة المعقدة للأنفاق السفلية.</p>
+            
+            <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-bold text-slate-500 bg-white dark:bg-carddark py-4 px-8 rounded-full w-fit mx-auto shadow-sm border border-slate-100 dark:border-slate-800">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-landmark text-secondary"></i>
+                    <span>مقال موسوعي (ويكي)</span>
+                </div>
+                <div class="w-1 h-1 bg-slate-300 rounded-full"></div>
+                <div><i class="fa-regular fa-clock ml-1"></i> 20 دقيقة قراءة</div>
+            </div>
+        </header>
+
+        <!-- الصورة الرئيسية للمقال -->
+        <div class="max-w-6xl mx-auto mb-16 rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl relative h-[450px] md:h-[650px] border border-slate-200 dark:border-slate-800">
+            <img src="https://cdn.alweb.com/thumbs/egyptencyclopedia/article/fit710x532/%D9%87%D8%B1%D9%85-%D8%B3%D9%82%D8%A7%D8%B1%D8%A9-%D8%A3%D9%88-%D9%87%D8%B1%D9%85-%D8%B2%D9%88%D8%B3%D8%B1-%D8%A7%D8%B9%D8%B1%D9%81-%D8%A3%D9%83%D8%AB%D8%B1.jpg" alt="هرم سقارة المدرج" class="w-full h-full object-cover">
+            
+            <!-- زر الحفظ العائم -->
+            <button class="bookmark-btn absolute top-6 right-6 bg-white/90 dark:bg-slate-900/90 w-14 h-14 flex items-center justify-center rounded-full text-slate-400 hover:text-secondary shadow-lg backdrop-blur-md text-2xl z-10 transition hover:scale-110" 
+                    data-id="wiki-saqqara" data-title="هرم زوسر المدرج: عبقرية إمحوتب" data-img="https://cdn.alweb.com/thumbs/egyptencyclopedia/article/fit710x532/%D9%87%D8%B1%D9%85-%D8%B3%D9%82%D8%A7%D8%B1%D8%A9-%D8%A3%D9%88-%D9%87%D8%B1%D9%85-%D8%B2%D9%88%D8%B3%D8%B1-%D8%A7%D8%B9%D8%B1%D9%81-%D8%A3%D9%83%D8%AB%D8%B1.jpg" data-cat="تاريخ فرعوني (ويكي)" title="حفظ المقال">
+                <i class="fa-regular fa-bookmark"></i>
+            </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 max-w-7xl mx-auto relative">
+            
+            <!-- الفهرس الجانبي الثابت -->
+            <aside class="hidden lg:block lg:col-span-4 relative">
+                <div class="sticky top-28 bg-cardbg dark:bg-carddark p-8 rounded-[2rem] shadow-sm border border-slate-100 dark:border-slate-800">
+                    <h3 class="font-heading font-black text-2xl text-primary dark:text-white mb-6 flex items-center gap-3">
+                        <i class="fa-solid fa-list-ul text-secondary"></i> محتويات الموسوعة
+                    </h3>
+                    <ul class="space-y-4 text-base font-bold text-slate-500">
+                        <li><a href="#intro" class="hover:text-secondary transition block border-r-2 border-transparent hover:border-secondary pr-3">1. مقدمة تاريخية</a></li>
+                        <li><a href="#history" class="hover:text-secondary transition block border-r-2 border-transparent hover:border-secondary pr-3">2. متى بُني وفي عهد مَن؟</a></li>
+                        <li><a href="#imhotep" class="hover:text-secondary transition block border-r-2 border-transparent hover:border-secondary pr-3">3. المهندس إمحوتب: العبقري الأول</a></li>
+                        <li><a href="#architecture" class="hover:text-secondary transition block border-r-2 border-transparent hover:border-secondary pr-3">4. التصميم والمراحل المعمارية</a></li>
+                        <li><a href="#complex" class="hover:text-secondary transition block border-r-2 border-transparent hover:border-secondary pr-3">5. المجموعة الهرمية لزوسر</a></li>
+                        <li><a href="#underground" class="hover:text-secondary transition block border-r-2 border-transparent hover:border-secondary pr-3">6. الغرف السفلية وشبكة الأنفاق</a></li>
+                        <li><a href="#significance" class="hover:text-secondary transition block border-r-2 border-transparent hover:border-secondary pr-3">7. الأهمية التاريخية للهرم</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- محتوى المقال الموسوعي -->
+            <article class="lg:col-span-8 prose max-w-none pb-20">
+                
+                <p id="intro" class="drop-cap">
+                    يعتبر هرم سقارة المدرج، المعروف أيضاً باسم هرم زوسر، نقطة التحول الأهم والأعظم في تاريخ العمارة الإنسانية. قبل هذا البناء، كانت مقابر الملوك والنبلاء في مصر القديمة عبارة عن مصاطب مبنية من الطوب اللبن (الطين المجفف في الشمس) الذي لا يصمد طويلاً أمام الزمن. ولكن مع بزوغ فجر الأسرة الثالثة، ظهرت رؤية معمارية غير مسبوقة غيرت وجه التاريخ، ونقلت مصر من عصر الطين إلى عصر الحجر الخالد.
+                </p>
+
+                <p>
+                    يقع الهرم في جبانة سقارة الأثرية، على بُعد حوالي 30 كيلومتراً جنوب العاصمة المصرية الحالية القاهرة، ويمثل الجزء المركزي والأبرز في مجموعة جنائزية واسعة كانت محاطة بسور حجري ضخم. هذا البناء ليس مجرد قبر، بل هو آلة زمن معمارية تروي لنا قصة تطور الفكر الهندسي البشري.
+                </p>
+
+                <h2 id="history">متى بُني وفي عهد مَن؟</h2>
+                <p>
+                    بُني هرم سقارة المدرج خلال القرن السابع والعشرين قبل الميلاد (حوالي 2670 - 2650 ق.م). تم تشييد هذا الصرح العظيم ليكون المثوى الأخير والمقبرة الأبدية للفرعون <strong>"زوسر" (Netjerikhet)</strong>، وهو الملك الأول (أو الثاني حسب بعض القوائم الملكية) في الأسرة المصرية الثالثة خلال عصر الدولة القديمة.
+                </p>
+                <p>
+                    كان عهد الملك زوسر عهداً يتسم بالاستقرار السياسي والازدهار الاقتصادي غير المسبوق، مما سمح بتوجيه الموارد والطاقات البشرية والمادية نحو إنجاز مشاريع قومية كبرى لم تشهد البشرية مثيلاً لها من قبل. حكم زوسر مصر لمدة تقارب 29 عاماً، وهي فترة كافية لتحقيق هذه القفزة المعمارية المذهلة.
+                </p>
+
+                <h2 id="imhotep">المهندس إمحوتب: العبقري الأول في التاريخ</h2>
+                <p>
+                    لا يمكن الحديث عن هرم سقارة دون ذكر العقل المدبر وراءه: <strong>إمحوتب (Imhotep)</strong>. يُعتبر إمحوتب أول مهندس معماري وطبيب ومهندس يُذكر اسمه بوضوح في سجلات التاريخ البشري. لم يكن مجرد بناء، بل كان الوزير الأكبر للملك زوسر، والكاهن الأعظم لإله الشمس "رع" في مدينة هليوبوليس.
+                </p>
+                
+                <blockquote class="border-r-8 border-secondary pr-8 my-12 py-8 bg-cardbg dark:bg-carddark rounded-l-3xl shadow-md">
+                    <p class="text-2xl font-heading font-black text-primary dark:text-white leading-relaxed italic mb-0">
+                        "عبقرية إمحوتب تكمن في أنه لم يخترع شكلاً جديداً من العدم، بل أخذ الشكل التقليدي للمصطبة، وبدأ في تكديس مصاطب أصغر فوقها، ليصنع سلماً حجرياً عملاقاً تصعد عليه روح الملك إلى السماء لتندمج مع الآلهة."
+                    </p>
+                </blockquote>
+
+                <p>
+                    وصلت شهرة إمحوتب وعبقريته إلى درجة أن الأجيال اللاحقة في العصور المتأخرة والبطلمية رفعته إلى مصاف الآلهة، وعبدوه كإله للطب والشفاء، وربطه الإغريق بإله الطب لديهم "أسقليبيوس".
+                </p>
+
+                <h2 id="architecture">التصميم والمراحل المعمارية</h2>
+                <p>
+                    يبلغ ارتفاع الهرم المدرج حوالي 62 متراً (203 قدم)، مع قاعدة مستطيلة تبلغ أبعادها حوالي 109 × 121 متراً. وكان مكسواً من الخارج بحجر جيري أبيض ناعم مصقول (تمت سرقة معظمه عبر العصور اللاحقة).
+                </p>
+                
+                <p>لم يُبنَ الهرم بشكله النهائي من المرة الأولى، بل مرّ بست مراحل هندسية معقدة وتوسعات مستمرة (تُعرف علمياً بالمراحل M1 إلى M3، ثم P1 إلى P2):</p>
+                
+                <ul class="list-disc pr-6 space-y-3 font-medium text-lg">
+                    <li><strong>المرحلة الأولى:</strong> بدأ البناء كمصطبة مربعة عادية من الحجر الجيري المحلي.</li>
+                    <li><strong>المراحل المتوسطة:</strong> تم توسيع المصطبة من جميع الجهات، ثم قرر إمحوتب بناء مصطبة ثانية أصغر فوقها، ثم ثالثة، ورابعة، ليتكون هرم من أربع درجات.</li>
+                    <li><strong>المراحل النهائية:</strong> تم توسيع الهرم مرة أخرى من الجانبين الشمالي والغربي، وإضافة درجتين إضافيتين، ليصبح الهرم بشكله النهائي المكون من <strong>ست درجات متدرجة</strong>.</li>
+                </ul>
+
+                <!-- صورة مدمجة داخل النص لتوضيح الهندسة -->
+                <img src="https://egymonuments.gov.eg/media/5002/037_cu0287-2.jpg" alt="المجموعة الهرمية وزخارفها">
+                <span class="block text-center text-sm text-slate-400 mt-2 mb-12 italic">استخدام الأعمدة الحجرية المتصلة بالجدران في مجموعة زوسر، وهي تحاكي شكل حزم الغاب والقصب.</span>
+
+                <h2 id="complex">المجموعة الهرمية لزوسر</h2>
+                <p>
+                    الهرم ليس وحيداً، بل يقع في قلب "مجموعة جنائزية" ضخمة مساحتها حوالي 37 فداناً، محاطة بسور ضخم من الحجر الجيري الأبيض يبلغ طوله حوالي 1.6 كيلومتر وارتفاعه 10.5 متر. يتميز السور بتصميمه المعقد الذي يضم 14 بوابة، منها 13 بوابة وهمية (أبواب كاذبة) لمرور روح الملك، وبوابة واحدة حقيقية فقط في الزاوية الجنوبية الشرقية لدخول الأحياء.
+                </p>
+                <h3>أهم مكونات المجموعة:</h3>
+                <ul class="list-disc pr-6 space-y-3 font-medium text-lg">
+                    <li><strong>بهو الأعمدة:</strong> ممر طويل يضم 40 عموداً حجرياً ضخماً منحوتاً ليحاكي شكل حزم الغاب ونبات البردي، مما يدل على انتقال التقنيات من المواد العضوية إلى الحجر.</li>
+                    <li><strong>فناء ساحة "حب-سد" (Heb-Sed):</strong> ساحة مخصصة لاحتفال الملك بعيد اليوبيل (بعد مرور 30 عاماً على حكمه) لتجديد شبابه وقوته الروحية والبدنية.</li>
+                    <li><strong>غرفة السرداب:</strong> غرفة صغيرة مغلقة تضم تمثالاً للملك زوسر (التمثال الأصلي الآن في المتحف المصري بالتحرير)، وبها ثقبان صغيران يسمحان لروح الملك (الكا) بالنظر إلى النجوم والطقوس الخارجية.</li>
+                </ul>
+
+                <h2 id="underground">الغرف السفلية وشبكة الأنفاق (العالم السفلي)</h2>
+                <p>
+                    إذا كان الهرم من الخارج معجزة هندسية، فإن ما يقع تحته هو "متاهة" حقيقية. تحت الهرم، قام العمال بحفر بئر مركزي ضخم بعمق حوالي 28 متراً، يمتد منه شبكة بالغة التعقيد من الأنفاق والممرات والغرف والمقابر يبلغ طولها الإجمالي حوالي 6 كيلومترات!
+                </p>
+                <p>
+                    في قاع البئر المركزي تقع <strong>حجرة الدفن الأساسية</strong> المبنية من كتل ضخمة من الجرانيت الوردي بوزن آلاف الأطنان، والتي كان يتم إنزالها من فتحة سقفية دائرية سُدت بكتلة جرانيتية تزن حوالي 3.5 طن (تُعرف باسم سدادة الجرانيت).
+                </p>
+                
+                <!-- صورة توضيحية للسيراميك الأزرق تحت الأرض -->
+                <img src="https://www.independentarabia.com/sites/default/files/thumbnails/image/2020/02/24/165331-1180114739.jpg" alt="القيشاني الأزرق">
+                <span class="block text-center text-sm text-slate-400 mt-2 mb-12 italic">بعض الغرف السفلية زُينت ببلاطات من "الفيانس" (القيشاني الأزرق والأخضر) المذهل لمحاكاة حصائر القصب التي كانت تزين قصر الملك في حياته الدنيوية.</span>
+
+                <h2 id="significance">الأهمية التاريخية للهرم</h2>
+                <p>
+                    لا يمكن المبالغة في تقدير أهمية هرم زوسر. إنه الحدث الفاصل الذي علم المصريين كيفية تقطيع الحجر، ونقله، ورصه بأسلوب هندسي دقيق يقاوم الجاذبية والزلازل. 
+                </p>
+                <p>
+                    نجاح إمحوتب في هذا المشروع هو ما عبّد الطريق لاحقاً للمهندسين العظام أمثال "حم إيونو" لبناء أهرامات الجيزة الكاملة (هرم خوفو وخفرع ومنكاورع) في الأسرة الرابعة. باختصار، لولا هرم زوسر المدرج في سقارة، لما كانت أهرامات الجيزة العظيمة لتوجد أبداً.
+                </p>
+
+            </article>
+        </div>
+    </main>
+
+    <!-- الفوتر مع التوقيع الدائري (Amr Hamada) -->
+    <footer class="bg-[#0b1120] text-white pt-16 pb-8 border-t border-slate-800 mt-auto">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 text-center md:text-right">
+                
+                <div>
+                    <h3 class="text-3xl font-heading font-black mb-4">عظمة وجلال <span class="text-secondary">مصر</span></h3>
+                    <p class="text-slate-400 leading-relaxed text-sm max-w-sm mx-auto md:mx-0">منصة مستقلة تهدف لتقديم محتوى عربي فاخر يجمع بين الأصالة والحداثة لإثراء الوعي الثقافي والتقني.</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <h4 class="font-heading font-bold text-lg mb-4">روابط سريعة</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li><a href="category.html" class="hover:text-secondary transition">التصنيفات</a></li>
+                        <li><a href="my-library.html" class="hover:text-secondary transition">مختاراتي</a></li>
+                        <li><a href="#" class="hover:text-secondary transition">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col items-center md:items-end">
+                    <h4 class="font-heading font-bold text-lg mb-4">تابعنا</h4>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- التوقيع (Avatar) -->
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-[#cca628] text-white flex items-center justify-center text-xl font-bold shadow-md">AH</div>
+                    <div class="text-right">
+                        <p class="text-lg font-bold text-slate-200">عمرو حمادة</p>
+                        <p class="text-xs text-slate-400">مطور ومصمم الواجهة</p>
+                    </div>
+                </div>
+                <div class="text-xs text-slate-400 text-center md:text-left">
+                    <p>© 2026 عظمة وجلال مصر. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- سكربتات (مؤشر القراءة + الوضع الليلي + الحفظ) -->
+    <script>
+        // مؤشر تقدم القراءة
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById("reading-progress").style.width = scrolled + "%";
+        });
+
+        // الوضع الليلي
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+            themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+        }
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            if (htmlElement.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+                themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+            } else {
+                localStorage.setItem('theme', 'light');
+                themeToggle.innerHTML = '<i class="fa-solid fa-moon"></i>';
+            }
+        });
+
+        // نظام حفظ المقالات (متصل بمختاراتي)
+        const bookmarkBtns = document.querySelectorAll('.bookmark-btn');
+        let savedArticles = JSON.parse(localStorage.getItem('savedArticles')) || [];
+
+        bookmarkBtns.forEach(btn => {
+            const articleId = btn.getAttribute('data-id');
+            // إذا كان المقال محفوظاً مسبقاً، اجعل الزر باللون الذهبي
+            if (savedArticles.some(article => article.id === articleId)) {
+                btn.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+            }
+
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const id = this.getAttribute('data-id');
+                const title = this.getAttribute('data-title');
+                const img = this.getAttribute('data-img');
+                const cat = this.getAttribute('data-cat');
+                
+                const index = savedArticles.findIndex(article => article.id === id);
+
+                if (index > -1) {
+                    savedArticles.splice(index, 1);
+                    this.innerHTML = '<i class="fa-regular fa-bookmark"></i>';
+                    alert('تم إزالة المقال من مختاراتك.');
+                } else {
+                    savedArticles.push({ id, title, img, cat });
+                    this.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+                    alert('تم حفظ المقال بنجاح في (مختاراتي). يمكنك العودة إليه لاحقاً.');
+                }
+                localStorage.setItem('savedArticles', JSON.stringify(savedArticles));
+            });
+        });
+    </script>
+</body>
+</html>

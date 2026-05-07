@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معبد الكرنك: أعظم وأضخم دار عبادة في التاريخ القديم | عظمة وجلال مصر</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { primary: '#0f172a', secondary: '#eab308', darkbg: '#020617', cardbg: '#ffffff', carddark: '#1e293b' },
+                    fontFamily: { sans: ['IBM Plex Sans Arabic'], heading: ['Cairo'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f8fafc; transition: background-color 0.3s ease; }
+        .dark body { background-color: #0f172a; }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid #e2e8f0; }
+        .dark .glass-nav { background: rgba(15, 23, 42, 0.9); border-bottom: 1px solid #334155; }
+        
+        /* مؤشر تقدم القراءة */
+        #reading-progress { position: fixed; top: 0; left: 0; height: 4px; background: #eab308; z-index: 1000; width: 0%; transition: width 0.1s ease-out; }
+        
+        /* تنسيقات المقال الطويل */
+        .prose p { margin-bottom: 2rem; font-size: 1.15rem; line-height: 2.2; color: #475569; }
+        .dark .prose p { color: #cbd5e1; }
+        .prose h2 { font-family: 'Cairo', sans-serif; color: #0f172a; margin-top: 3.5rem; margin-bottom: 1.5rem; font-size: 2rem; font-weight: 900; position: relative; padding-right: 1rem; border-right: 4px solid #eab308; }
+        .dark .prose h2 { color: #f8fafc; }
+        .prose ul { margin-bottom: 2rem; list-style-type: none; padding-right: 1rem; }
+        .prose ul li { position: relative; padding-right: 1.5rem; margin-bottom: 1rem; color: #475569; font-size: 1.15rem; }
+        .dark .prose ul li { color: #cbd5e1; }
+        .prose ul li::before { content: "\f100"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; right: 0; color: #eab308; }
+        .prose img { border-radius: 1.5rem; margin: 3rem 0; width: 100%; box-shadow: 0 10px 30px -10px rgba(0,0,0,0.15); }
+        .drop-cap:first-letter { float: right; font-size: 4rem; line-height: 0.8; margin-left: 0.75rem; color: #eab308; font-family: 'Cairo', sans-serif; font-weight: 900; padding-top: 0.5rem; }
+    </style>
+</head>
+<body class="text-slate-800 dark:text-slate-200 antialiased flex flex-col min-h-screen relative">
+
+    <!-- شريط تقدم القراءة -->
+    <div id="reading-progress"></div>
+
+    <!-- Header -->
+    <header class="glass-nav sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-heading font-black text-primary dark:text-white tracking-tight hover:opacity-80 transition">
+                عظمة وجلال مصر
+            </a>
+            <nav class="hidden md:flex items-center gap-6 font-heading font-bold text-sm">
+                <a href="index.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">الرئيسية</a>
+                <a href="category-pharaonic.html" class="text-secondary border-b-2 border-secondary pb-1">حضارة فرعونية</a>
+                <a href="category.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">تراث وفنون</a>
+                <a href="category.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">سياحة وسفر</a>
+                <a href="my-library.html" class="bg-primary text-white dark:bg-white dark:text-primary px-4 py-2 rounded-full hover:bg-secondary dark:hover:bg-secondary dark:hover:text-white transition flex items-center gap-2 shadow-md">
+                    <i class="fa-solid fa-bookmark"></i> مختاراتي
+                </a>
+            </nav>
+            <div class="flex items-center gap-4 text-slate-500 dark:text-slate-400">
+                <button id="theme-toggle" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition"><i class="fa-solid fa-moon"></i></button>
+                <a href="category-pharaonic.html" class="hidden md:flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 w-10 h-10 hover:text-secondary transition"><i class="fa-solid fa-arrow-left"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 lg:px-8 py-10 flex-1">
+        
+        <!-- مسار التنقل (Breadcrumbs) -->
+        <nav class="text-sm font-bold text-slate-400 mb-8">
+            <a href="index.html" class="hover:text-secondary">الرئيسية</a> 
+            <span class="mx-2">/</span> 
+            <a href="category-pharaonic.html" class="hover:text-secondary">تاريخ فرعوني</a> 
+            <span class="mx-2">/</span> 
+            <span class="text-primary dark:text-white">معبد الكرنك</span>
+        </nav>
+
+        <!-- عنوان المقال ومعلوماته -->
+        <header class="max-w-4xl mx-auto text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-heading font-black text-primary dark:text-white mb-6 leading-[1.3]">معبد الكرنك: أعظم وأضخم دار عبادة في التاريخ القديم</h1>
+            <p class="text-xl text-slate-500 mb-8">جولة في قاعة الأعمدة الكبرى وأسرار البحيرة المقدسة التي لم تجف مياهها قط منذ آلاف السنين في قلب مدينة الأقصر.</p>
+            
+            <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-bold text-slate-500">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-monument text-secondary"></i>
+                    <span>تاريخ وعمارة المعابد</span>
+                </div>
+                <div class="w-1 h-1 bg-slate-300 rounded-full"></div>
+                <div><i class="fa-regular fa-calendar ml-1"></i> 5 مايو 2026</div>
+                <div class="w-1 h-1 bg-slate-300 rounded-full"></div>
+                <div><i class="fa-regular fa-clock ml-1"></i> 14 دقيقة قراءة</div>
+            </div>
+        </header>
+
+        <!-- الصورة الرئيسية للمقال -->
+        <div class="max-w-6xl mx-auto mb-16 rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl relative h-[400px] md:h-[600px]">
+            <img src="https://img.youm7.com/large/20240311092106216.jpg" alt="معبد الكرنك" class="w-full h-full object-cover">
+            <!-- زر حفظ المقال (عائم على الصورة) -->
+            <button class="bookmark-btn absolute top-6 right-6 bg-white/90 dark:bg-slate-900/90 w-12 h-12 flex items-center justify-center rounded-full text-slate-400 hover:text-secondary shadow-lg backdrop-blur-sm text-xl z-10" 
+                    data-id="phar-4" 
+                    data-title="معبد الكرنك: أعظم وأضخم دار عبادة في التاريخ القديم" 
+                    data-img="https://www.mobtada.com/resize?src=uploads/images/2018/12/580795.jpg&w=750&h=450&zc=0&q=70" 
+                    data-cat="تاريخ فرعوني" 
+                    data-url="article-karnak.html" 
+                    title="حفظ المقال">
+                <i class="fa-regular fa-bookmark"></i>
+            </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-7xl mx-auto">
+            
+            <!-- القائمة الجانبية (الفهرس الثابت + المشاركة) -->
+            <aside class="hidden lg:block lg:col-span-3">
+                <div class="sticky top-28 bg-white dark:bg-carddark p-6 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-800">
+                    <h3 class="font-heading font-black text-xl text-primary dark:text-white mb-6 border-b border-slate-100 dark:border-slate-800 pb-4">محتويات المقال</h3>
+                    <ul class="space-y-4 text-sm font-bold text-slate-500">
+                        <li><a href="#intro" class="hover:text-secondary transition block">مدينة الإله آمون</a></li>
+                        <li><a href="#hall" class="hover:text-secondary transition block">صالة الأعمدة الكبرى: غابة الحجر</a></li>
+                        <li><a href="#lake" class="hover:text-secondary transition block">معجزة البحيرة المقدسة</a></li>
+                        <li><a href="#obelisk" class="hover:text-secondary transition block">مسلة الملكة حتشبسوت</a></li>
+                        <li><a href="#sphinx" class="hover:text-secondary transition block">طريق الكباش ومواكب الآلهة</a></li>
+                    </ul>
+                    
+                    <!-- صندوق مشاركة -->
+                    <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-800 text-center">
+                        <p class="text-xs font-bold text-slate-400 mb-3">شارك الاكتشاف:</p>
+                        <div class="flex justify-center gap-2">
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#1877F2] hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></button>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#1DA1F2] hover:text-white transition"><i class="fa-brands fa-twitter"></i></button>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#25D366] hover:text-white transition"><i class="fa-brands fa-whatsapp"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- محتوى المقال الفعلي -->
+            <article class="lg:col-span-9 prose max-w-none">
+                
+                <p id="intro" class="drop-cap">
+                    الكرنك ليس مجرد معبد عادي، بل هو كتاب حجري مفتوح يسجل تاريخ مصر القديمة عبر ألفي عام. يقع المعبد في مدينة الأقصر (طيبة القديمة)، ويُعد أكبر مجمع ديني في العالم، حيث استمر البناء والإضافة إليه منذ عصر الدولة الوسطى وحتى العصر البطلمي. كان الكرنك يُعرف قديماً باسم "إيپت سوت" والذي يعني "البقعة الأكثر اصطفاءً" أو "المكان المختار".
+                </p>
+
+                <p>
+                    هذا المجمع الضخم كان مكرساً بشكل أساسي لعبادة "ثالوث طيبة" المقدس: الإله آمون رع (سيد الآلهة)، وزوجته الإلهة موت، وابنهما الإله خونسو إله القمر. كل فرعون كان يعتلي عرش مصر كان يحرص على ترك بصمته في الكرنك تقرباً للآلهة وتخليداً لاسمه.
+                </p>
+
+                <h2 id="hall">صالة الأعمدة الكبرى: غابة الحجر</h2>
+                <p>
+                    بمجرد تجاوزك الصرح الثاني للمعبد، ستجد نفسك أمام واحدة من أعظم العجائب المعمارية التي صنعها الإنسان: صالة الأعمدة الكبرى. بمساحة تتجاوز 5000 متر مربع، تضم هذه القاعة الأسطورية <strong>134 عموداً حجرياً ضخماً</strong> مصطفة في 16 صفاً.
+                </p>
+                
+                <ul>
+                    <li><strong>الأعمدة المركزية:</strong> يوجد 12 عموداً في المنتصف (بناها أمنحتب الثالث) يبلغ ارتفاع الواحد منها 21 متراً، وقطره واسع لدرجة أنه يتسع لـ 50 شخصاً ليقفوا فوق تاجه المفتوح على شكل زهرة البردي.</li>
+                    <li><strong>الأعمدة الجانبية:</strong> عددها 122 عموداً أقصر قليلاً، وتيجانها مغلقة لتمثل براعم البردي.</li>
+                    <li><strong>الزخارف:</strong> كل شبر من هذه الأعمدة مغطى بالنقوش الغائرة والبارزة التي تسجل انتصارات الملك سيتي الأول ورمسيس الثاني، وكانت قديماً مطلية بألوان زاهية لا يزال بعضها باقياً حتى اليوم.</li>
+                </ul>
+
+                <img src="https://www.mobtada.com/resize?src=uploads/images/2018/12/580795.jpg&w=750&h=450&zc=0&q=70" alt="صالة الأعمدة في الكرنك">
+                <span class="block text-center text-sm text-slate-400 mt-2 mb-8">غابة من الأعمدة الحجرية العملاقة، تقف كشاهد على تفوق الهندسة المصرية القديمة.</span>
+
+                <blockquote class="border-r-8 border-secondary pr-8 my-12 py-6 bg-slate-50 dark:bg-carddark rounded-l-3xl shadow-sm text-center md:text-right">
+                    <p class="text-2xl md:text-3xl font-heading font-black text-primary dark:text-white leading-relaxed italic mb-0">
+                        "في الكرنك، تشعر بضآلة حجمك كإنسان أمام عظمة ما بناه الأجداد. إنه المكان الذي تتحدث فيه الحجارة بصوت مسموع لتروي أمجاد إمبراطورية حكمت العالم القديم."
+                    </p>
+                </blockquote>
+
+                <h2 id="lake">معجزة البحيرة المقدسة</h2>
+                <p>
+                    في قلب المعبد تقع "البحيرة المقدسة"، وهي حوض مائي مستطيل تبلغ مساحته حوالي 80 في 40 متراً. كانت هذه البحيرة تُستخدم قديماً لطقوس التطهير والتنظيف للكهنة قبل دخولهم إلى قدس الأقداس وأداء الشعائر للإله آمون.
+                </p>
+                <p>
+                    اللغز الأكبر المحيط بهذه البحيرة هو أن مياهها <strong>لم تجف قط منذ آلاف السنين</strong>، كما أن منسوب المياه فيها يظل ثابتاً لا يتغير مهما اختلفت فصول السنة أو تغير منسوب نهر النيل. يعتقد المهندسون أن الفراعنة صمموا نظاماً عبقرياً تحت الأرض يربط البحيرة بالمياه الجوفية لنهر النيل بآلية تضمن تجدد المياه باستمرار دون أن تفيض أو تجف.
+                </p>
+                
+                <h2 id="obelisk">مسلة الملكة حتشبسوت</h2>
+                <p>
+                    بينما تتجول في المعبد، سيجذب نظرك بناء عملاق يخترق السماء: إنها مسلة الملكة حتشبسوت. تُعد هذه المسلة أطول مسلة باقية في مصر، حيث يبلغ ارتفاعها حوالي 30 متراً وتزن أكثر من 300 طن، وهي منحوتة من قطعة واحدة متصلة من الجرانيت الوردي الذي جُلب من أسوان.
+                </p>
+                <p>
+                    نقشت حتشبسوت على قاعدة المسلة نصاً تعبر فيه عن قلقها من حكم الأجيال القادمة، قائلة: <em>"قلبي يرتجف ذهاباً وإياباً عندما أفكر في ما سيقوله الناس، أولئك الذين سيرون آثاري في السنوات القادمة ويتحدثون عما فعلته"</em>.
+                </p>
+
+                <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&w=1200&q=80" alt="طريق الكباش">
+                <span class="block text-center text-sm text-slate-400 mt-2 mb-8">طريق الكباش العظيم، المسار المقدس الذي كان يشهد الاحتفالات المهيبة بفيضان النيل وعيد الأوبت.</span>
+
+                <h2 id="sphinx">طريق الكباش ومواكب الآلهة</h2>
+                <p>
+                    يبدأ من بوابة معبد الكرنك وينتهي عند معبد الأقصر طريق أسطوري يمتد لنحو 3 كيلومترات، يُعرف بـ "طريق الكباش" (طريق أبو الهول). تصطف على جانبي هذا الطريق مئات التماثيل التي تتخذ جسد أسد (رمز القوة) ورأس كبش (الرمز المقدس للإله آمون).
+                </p>
+                <p>
+                    كان هذا الطريق هو الممر الرئيسي لموكب "عيد الأوبت"، وهو احتفال سنوي مهيب يتم فيه نقل تماثيل آمون وموت وخونسو في زوارق مقدسة من الكرنك إلى معبد الأقصر وسط احتفالات شعبية صاخبة وترانيم الكهنة.
+                </p>
+                <p>
+                    اليوم، يظل معبد الكرنك ليس مجرد أثر سياحي، بل موسوعة معمارية حية تؤكد أن عبقرية المصري القديم لم تقتصر على بناء المقابر والأهرامات، بل امتدت لبناء دور عبادة تتحدى حدود الزمان والمكان.
+                </p>
+
+                <!-- Tags / الكلمات المفتاحية -->
+                <div class="mt-12 flex flex-wrap gap-3 border-t border-slate-200 dark:border-slate-800 pt-8">
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#الكرنك</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#الأقصر</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#آمون</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#معابد_فرعونية</a>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- الفوتر مع التوقيع الدائري -->
+    <footer class="bg-[#0b1120] text-white pt-16 pb-8 border-t border-slate-800 mt-auto">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 text-center md:text-right">
+                
+                <div>
+                    <h3 class="text-3xl font-heading font-black mb-4">عظمة وجلال <span class="text-secondary">مصر</span></h3>
+                    <p class="text-slate-400 leading-relaxed text-sm max-w-sm mx-auto md:mx-0">منصة مستقلة تهدف لتقديم محتوى عربي فاخر يجمع بين الأصالة والحداثة لإثراء الوعي الثقافي والتقني.</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <h4 class="font-heading font-bold text-lg mb-4">روابط سريعة</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li><a href="category.html" class="hover:text-secondary transition">التصنيفات</a></li>
+                        <li><a href="my-library.html" class="hover:text-secondary transition">مختاراتي</a></li>
+                        <li><a href="#" class="hover:text-secondary transition">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col items-center md:items-end">
+                    <h4 class="font-heading font-bold text-lg mb-4">تابعنا</h4>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md">FB</a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md">X</a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md">IG</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- التوقيع (Avatar) -->
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-[#cca628] text-white flex items-center justify-center text-xl font-bold shadow-md">AH</div>
+                    <div class="text-right">
+                        <p class="text-lg font-bold text-slate-200">عمرو حمادة</p>
+                        <p class="text-xs text-slate-400">مطور ومصمم الواجهة</p>
+                    </div>
+                </div>
+                <div class="text-xs text-slate-400 text-center md:text-left">
+                    <p>© 2026 عظمة وجلال مصر. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- سكربتات (مؤشر القراءة + الوضع الليلي + الحفظ) -->
+    <script>
+        // 1. مؤشر تقدم القراءة
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById("reading-progress").style.width = scrolled + "%";
+        });
+
+        // 2. الوضع الليلي
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+            themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+        }
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            if (htmlElement.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+                themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+            } else {
+                localStorage.setItem('theme', 'light');
+                themeToggle.innerHTML = '<i class="fa-solid fa-moon"></i>';
+            }
+        });
+
+        // 3. نظام حفظ المقالات (متصل بمختاراتي)
+        const bookmarkBtns = document.querySelectorAll('.bookmark-btn');
+        let savedArticles = JSON.parse(localStorage.getItem('savedArticles')) || [];
+
+        bookmarkBtns.forEach(btn => {
+            const articleId = btn.getAttribute('data-id');
+            // إذا كان المقال محفوظاً مسبقاً، اجعل الزر باللون الذهبي
+            if (savedArticles.some(article => article.id === articleId)) {
+                btn.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+            }
+
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const id = this.getAttribute('data-id');
+                const title = this.getAttribute('data-title');
+                const img = this.getAttribute('data-img');
+                const cat = this.getAttribute('data-cat');
+                const url = this.getAttribute('data-url');
+                
+                const index = savedArticles.findIndex(article => article.id === id);
+
+                if (index > -1) {
+                    savedArticles.splice(index, 1);
+                    this.innerHTML = '<i class="fa-regular fa-bookmark"></i>';
+                    alert('تم إزالة المقال من مختاراتك.');
+                } else {
+                    savedArticles.push({ id, title, img, cat, url });
+                    this.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+                    alert('تم حفظ المقال بنجاح في (مختاراتي). يمكنك العودة إليه لاحقاً.');
+                }
+                localStorage.setItem('savedArticles', JSON.stringify(savedArticles));
+            });
+        });
+    </script>
+</body>
+</html>

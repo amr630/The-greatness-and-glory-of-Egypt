@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حتشبسوت: الملكة التي حكمت مصر بقبضة من ذهب | عظمة وجلال مصر</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { primary: '#0f172a', secondary: '#eab308', darkbg: '#020617', cardbg: '#ffffff', carddark: '#1e293b' },
+                    fontFamily: { sans: ['IBM Plex Sans Arabic'], heading: ['Cairo'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #f8fafc; transition: background-color 0.3s ease; }
+        .dark body { background-color: #0f172a; }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border-bottom: 1px solid #e2e8f0; }
+        .dark .glass-nav { background: rgba(15, 23, 42, 0.9); border-bottom: 1px solid #334155; }
+        
+        /* مؤشر تقدم القراءة */
+        #reading-progress { position: fixed; top: 0; left: 0; height: 4px; background: #eab308; z-index: 1000; width: 0%; transition: width 0.1s ease-out; }
+        
+        /* تنسيقات المقال الطويل */
+        .prose p { margin-bottom: 2rem; font-size: 1.15rem; line-height: 2.2; color: #475569; }
+        .dark .prose p { color: #cbd5e1; }
+        .prose h2 { font-family: 'Cairo', sans-serif; color: #0f172a; margin-top: 3.5rem; margin-bottom: 1.5rem; font-size: 2rem; font-weight: 900; position: relative; padding-right: 1rem; border-right: 4px solid #eab308; }
+        .dark .prose h2 { color: #f8fafc; }
+        .prose ul { margin-bottom: 2rem; list-style-type: none; padding-right: 1rem; }
+        .prose ul li { position: relative; padding-right: 1.5rem; margin-bottom: 1rem; color: #475569; font-size: 1.15rem; }
+        .dark .prose ul li { color: #cbd5e1; }
+        .prose ul li::before { content: "\f100"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; right: 0; color: #eab308; }
+        .prose img { border-radius: 1.5rem; margin: 3rem 0; width: 100%; box-shadow: 0 10px 30px -10px rgba(0,0,0,0.15); }
+        .drop-cap:first-letter { float: right; font-size: 4rem; line-height: 0.8; margin-left: 0.75rem; color: #eab308; font-family: 'Cairo', sans-serif; font-weight: 900; padding-top: 0.5rem; }
+    </style>
+</head>
+<body class="text-slate-800 dark:text-slate-200 antialiased flex flex-col min-h-screen relative">
+
+    <!-- شريط تقدم القراءة -->
+    <div id="reading-progress"></div>
+
+    <!-- Header -->
+    <header class="glass-nav sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="text-2xl font-heading font-black text-primary dark:text-white tracking-tight hover:opacity-80 transition">
+                عظمة وجلال مصر
+            </a>
+            <nav class="hidden md:flex items-center gap-6 font-heading font-bold text-sm">
+                <a href="index.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">الرئيسية</a>
+                <a href="category-pharaonic.html" class="text-secondary border-b-2 border-secondary pb-1">حضارة فرعونية</a>
+                <a href="category.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">تراث وفنون</a>
+                <a href="category.html" class="text-slate-500 hover:text-primary dark:hover:text-white transition">سياحة وسفر</a>
+                <a href="my-library.html" class="bg-primary text-white dark:bg-white dark:text-primary px-4 py-2 rounded-full hover:bg-secondary dark:hover:bg-secondary dark:hover:text-white transition flex items-center gap-2 shadow-md">
+                    <i class="fa-solid fa-bookmark"></i> مختاراتي
+                </a>
+            </nav>
+            <div class="flex items-center gap-4 text-slate-500 dark:text-slate-400">
+                <button id="theme-toggle" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition"><i class="fa-solid fa-moon"></i></button>
+                <a href="category-pharaonic.html" class="hidden md:flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 w-10 h-10 hover:text-secondary transition"><i class="fa-solid fa-arrow-left"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 lg:px-8 py-10 flex-1">
+        
+        <!-- مسار التنقل (Breadcrumbs) -->
+        <nav class="text-sm font-bold text-slate-400 mb-8">
+            <a href="index.html" class="hover:text-secondary">الرئيسية</a> 
+            <span class="mx-2">/</span> 
+            <a href="category-pharaonic.html" class="hover:text-secondary">تاريخ فرعوني</a> 
+            <span class="mx-2">/</span> 
+            <span class="text-primary dark:text-white">الملكة حتشبسوت</span>
+        </nav>
+
+        <!-- عنوان المقال ومعلوماته -->
+        <header class="max-w-4xl mx-auto text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-heading font-black text-primary dark:text-white mb-6 leading-[1.3]">حتشبسوت: الملكة التي حكمت مصر بقبضة من ذهب</h1>
+            <p class="text-xl text-slate-500 mb-8">كيف تمكنت امرأة من اعتلاء عرش مصر وتدشين عصر من الرخاء الاقتصادي، وما سر معبدها الفريد في الدير البحري؟</p>
+            
+            <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-bold text-slate-500">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-crown text-secondary"></i>
+                    <span>شخصيات تاريخية</span>
+                </div>
+                <div class="w-1 h-1 bg-slate-300 rounded-full"></div>
+                <div><i class="fa-regular fa-calendar ml-1"></i> 5 مايو 2026</div>
+                <div class="w-1 h-1 bg-slate-300 rounded-full"></div>
+                <div><i class="fa-regular fa-clock ml-1"></i> 16 دقيقة قراءة</div>
+            </div>
+        </header>
+
+        <!-- الصورة الرئيسية للمقال -->
+        <div class="max-w-6xl mx-auto mb-16 rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl relative h-[400px] md:h-[600px]">
+            <img src="https://static.hiamag.com/styles/1000x1000/public/2025-10/%D8%B5%D9%88%D8%B1%D8%A9%20%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9%20%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA%20%D9%82%D8%A7%D8%A6%D8%AF%D8%A9%20%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%88%D9%8A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D9%83%D9%81%D8%A7%D8%AD%D9%87%D8%A7%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%20%D9%85%D9%86%20%D9%85%D9%86%D9%91%D8%A8%D8%B1%D9%87%D9%8A.jpg?h=93fa4828" alt="الملكة حتشبسوت" class="w-full h-full object-cover" style="object-position: top;">
+            <!-- زر حفظ المقال -->
+            <button class="bookmark-btn absolute top-6 right-6 bg-white/90 dark:bg-slate-900/90 w-12 h-12 flex items-center justify-center rounded-full text-slate-400 hover:text-secondary shadow-lg backdrop-blur-sm text-xl z-10" 
+                    data-id="phar-5" 
+                    data-title="حتشبسوت: الملكة التي حكمت مصر بقبضة من ذهب" 
+                    data-img="https://static.hiamag.com/styles/1000x1000/public/2025-10/%D8%B5%D9%88%D8%B1%D8%A9%20%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9%20%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA%20%D9%82%D8%A7%D8%A6%D8%AF%D8%A9%20%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9%20%D8%AA%D8%B1%D9%88%D9%8A%20%D8%B1%D8%AD%D9%84%D8%A9%20%D9%83%D9%81%D8%A7%D8%AD%D9%87%D8%A7%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%20%D9%85%D9%86%20%D9%85%D9%86%D9%91%D8%A8%D8%B1%D9%87%D9%8A.jpg?h=93fa4828" 
+                    data-cat="تاريخ فرعوني" 
+                    data-url="article-hatshepsut.html" 
+                    title="حفظ المقال">
+                <i class="fa-regular fa-bookmark"></i>
+            </button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-7xl mx-auto">
+            
+            <!-- القائمة الجانبية (الفهرس الثابت + المشاركة) -->
+            <aside class="hidden lg:block lg:col-span-3">
+                <div class="sticky top-28 bg-white dark:bg-carddark p-6 rounded-3xl shadow-sm border border-slate-100 dark:border-slate-800">
+                    <h3 class="font-heading font-black text-xl text-primary dark:text-white mb-6 border-b border-slate-100 dark:border-slate-800 pb-4">محتويات المقال</h3>
+                    <ul class="space-y-4 text-sm font-bold text-slate-500">
+                        <li><a href="#intro" class="hover:text-secondary transition block">تمرد على التقاليد</a></li>
+                        <li><a href="#throne" class="hover:text-secondary transition block">اعتلاء العرش: اللحية المستعارة</a></li>
+                        <li><a href="#peace" class="hover:text-secondary transition block">عصر السلام والرخاء الاقتصادي</a></li>
+                        <li><a href="#punt" class="hover:text-secondary transition block">الرحلة الأسطورية لبلاد بونت</a></li>
+                        <li><a href="#temple" class="hover:text-secondary transition block">الدير البحري: درة التاج المعماري</a></li>
+                        <li><a href="#legacy" class="hover:text-secondary transition block">محاولة محو الذاكرة</a></li>
+                    </ul>
+                    
+                    <!-- صندوق مشاركة -->
+                    <div class="mt-8 pt-6 border-t border-slate-100 dark:border-slate-800 text-center">
+                        <p class="text-xs font-bold text-slate-400 mb-3">شارك القصة:</p>
+                        <div class="flex justify-center gap-2">
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#1877F2] hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></button>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#1DA1F2] hover:text-white transition"><i class="fa-brands fa-twitter"></i></button>
+                            <button class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center hover:bg-[#25D366] hover:text-white transition"><i class="fa-brands fa-whatsapp"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- محتوى المقال الفعلي -->
+            <article class="lg:col-span-9 prose max-w-none">
+                
+                <p id="intro" class="drop-cap">
+                    في مجتمع تحكمه تقاليد ذكورية صارمة، حيث كان يُنظر إلى الفرعون على أنه التجسيد الحي للإله "حورس" الذكر، ظهرت امرأة لتكسر كل القواعد وتكتب اسمها بحروف من ذهب في سجلات التاريخ. إنها "حتشبسوت خنمت آمون"، ابنة الملك تحتمس الأول، والملكة التي حفرت مكانتها كأنجح من حكم مصر في الأسرة الثامنة عشرة.
+                </p>
+
+                <p>
+                    لم تكن حتشبسوت مجرد زوجة لملك أو وصية على العرش، بل اتخذت خطوة جريئة وغير مسبوقة بتنصيب نفسها "فرعوناً" كامل الصلاحيات، متجاوزة ابن زوجها (تحتمس الثالث) الذي كان طفلاً صغيراً آنذاك.
+                </p>
+
+                <h2 id="throne">اعتلاء العرش: اللحية المستعارة والذكاء السياسي</h2>
+                <p>
+                    لإضفاء الشرعية على حكمها أمام الكهنة والشعب، استخدمت حتشبسوت ذكاءً سياسياً حاداً. بدأت في تصوير نفسها في التماثيل والنقوش بملامح ذكورية؛ فارتدت النقبة الملكية، ووضعت اللحية المستعارة، وأمسكت بصولجان الحكم. لم يكن هذا تنكراً، بل كان إعلاناً سياسياً بأنها تمتلك "قوة الفرعون" بغض النظر عن جنسها.
+                </p>
+                <p>
+                    كما روجت لأسطورة "الولادة الإلهية"، حيث نقشت على جدران معبدها قصة تزعم فيها أن الإله آمون نفسه هو والدها الحقيقي، وأنه اختارها لتحكم مصر، مما جعل معارضتها بمثابة معارضة لإرادة الآلهة.
+                </p>
+
+                <blockquote class="border-r-8 border-secondary pr-8 my-12 py-6 bg-slate-50 dark:bg-carddark rounded-l-3xl shadow-sm text-center md:text-right">
+                    <p class="text-2xl md:text-3xl font-heading font-black text-primary dark:text-white leading-relaxed italic mb-0">
+                        "لم تُشغل حتشبسوت نفسها بالحروب وسفك الدماء، بل وجهت طاقة إمبراطوريتها نحو البناء، التجارة، ورفع مستوى معيشة شعبها."
+                    </p>
+                </blockquote>
+
+                <h2 id="peace">عصر السلام والرخاء الاقتصادي</h2>
+                <p>
+                    على عكس أسلافها وخلفائها الذين اشتهروا بالتوسعات العسكرية، تميز عصر حتشبسوت (الذي استمر لأكثر من 20 عاماً) بالسلام والاستقرار. أدركت الملكة أن قوة مصر الحقيقية تكمن في اقتصادها وتجارتها.
+                </p>
+                
+                <ul>
+                    <li><strong>إعادة فتح طرق التجارة:</strong> قامت بتأمين وتوسيع شبكات التجارة التي توقفت خلال فترة احتلال الهكسوس لمصر.</li>
+                    <li><strong>تنشيط المناجم:</strong> أعادت العمل في مناجم النحاس والفيروز في شبه جزيرة سيناء.</li>
+                    <li><strong>النهضة المعمارية:</strong> ملأت مصر بالمسلات العملاقة، وأضافت الكثير لمعبد الكرنك، ووفرت آلاف فرص العمل للحرفيين والمهندسين.</li>
+                </ul>
+
+                <img src="https://scontent.fcai19-4.fna.fbcdn.net/v/t39.30808-6/541523470_122272867160071558_8832386401460851777_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=7b2446&_nc_ohc=n3xih1Fhrh0Q7kNvwH91_DV&_nc_oc=Adoxa88Plw2hL30jjiMoKEmVuAkgET0OoWYRzmF-uWGjwj8Tdn6cKXDHkqfdZULp3eU&_nc_zt=23&_nc_ht=scontent.fcai19-4.fna&_nc_gid=tvt01y8k_LiwZ3BY6QepsQ&_nc_ss=7b2a8&oh=00_Af6KMMpuY34OIFsiohAaynvIFanZxycVNnbaWtITewzaRA&oe=69FD7BC5" alt="النقوش الفرعونية والتجارة">
+                <span class="block text-center text-sm text-slate-400 mt-2 mb-8">سجلت حتشبسوت إنجازاتها التجارية بدقة على جدران المعابد لتخلد ذكرى رحلاتها.</span>
+
+                <h2 id="punt">الرحلة الأسطورية لبلاد بونت</h2>
+                <p>
+                    من أعظم إنجازاتها إرسال بعثة تجارية كبرى إلى "بلاد بونت" (يعتقد أنها تقع في منطقة القرن الأفريقي أو الصومال حالياً). كانت هذه البعثة مكونة من خمس سفن ضخمة، عادت محملة بثروات طائلة لم ترها مصر من قبل.
+                </p>
+                <p>
+                    جلبت السفن أخشاب الأبنوس، العاج، الذهب، جلود الفهود، ريش النعام، بالإضافة إلى أشجار البخور الحية التي زُرعت لاحقاً في أفنية المعابد المصرية. لقد جسدت هذه الرحلة قوة الأسطول المصري ومهارة البحارة في تحدي أمواج البحر الأحمر.
+                </p>
+
+                <h2 id="temple">معبد الدير البحري: درة التاج المعماري</h2>
+                <p>
+                    لا يمكن ذكر حتشبسوت دون ذكر تحفتها الخالدة: معبد الدير البحري بالبر الغربي للأقصر. صمم هذا المعبد المهندس العبقري "سننموت" (الذي كان أقرب المقربين للملكة). 
+                </p>
+                <p>
+                    يتميز المعبد بتصميمه الفريد الذي يختلف عن أي معبد مصري آخر؛ فهو يتكون من ثلاث شرفات متدرجة ترتفع فوق بعضها البعض، وتستند إلى أعمدة حجرية رشيقة، وكأنه يندمج بشكل سحري مع المنحدرات الجبلية الجيرية الشاهقة خلفه. كان المعبد محاطاً بحدائق غناء مليئة بالأشجار النادرة التي جُلبت من بونت.
+                </p>
+
+                <h2 id="legacy">محاولة محو الذاكرة</h2>
+                <p>
+                    بعد وفاة حتشبسوت، اعتلى "تحتمس الثالث" العرش، ليصبح واحداً من أعظم القادة العسكريين في التاريخ. ولكن في أواخر حكمه، حدث شيء غريب؛ بدأت حملة منظمة لمحو اسم حتشبسوت وصورها من على جدران المعابد والمسلات. 
+                </p>
+                <p>
+                    هل كان هذا انتقاماً شخصياً لأنها سلبته العرش في صغره؟ أم كانت خطوة سياسية لضمان عدم تولي أي امرأة الحكم بعد ذلك وحصر التسلسل الملكي في خط الذكور؟ أياً كان السبب، فقد فشلت تلك المحاولة. فقد تمكن علماء المصريات في العصر الحديث من تجميع القطع المتناثرة، لتعود حتشبسوت من جديد، وتتربع على عرش التاريخ كواحدة من أعظم الشخصيات القيادية التي عرفتها البشرية.
+                </p>
+
+                <!-- Tags / الكلمات المفتاحية -->
+                <div class="mt-12 flex flex-wrap gap-3 border-t border-slate-200 dark:border-slate-800 pt-8">
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#حتشبسوت</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#الدير_البحري</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#الأسرة_الثامنة_عشر</a>
+                    <a href="search.html" class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold px-4 py-2 rounded-full text-sm hover:bg-secondary hover:text-white transition">#ملكات_مصر</a>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- الفوتر مع التوقيع الدائري -->
+    <footer class="bg-[#0b1120] text-white pt-16 pb-8 border-t border-slate-800 mt-auto">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12 text-center md:text-right">
+                
+                <div>
+                    <h3 class="text-3xl font-heading font-black mb-4">عظمة وجلال <span class="text-secondary">مصر</span></h3>
+                    <p class="text-slate-400 leading-relaxed text-sm max-w-sm mx-auto md:mx-0">منصة مستقلة تهدف لتقديم محتوى عربي فاخر يجمع بين الأصالة والحداثة لإثراء الوعي الثقافي والتقني.</p>
+                </div>
+
+                <div class="flex flex-col items-center">
+                    <h4 class="font-heading font-bold text-lg mb-4">روابط سريعة</h4>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li><a href="category.html" class="hover:text-secondary transition">التصنيفات</a></li>
+                        <li><a href="my-library.html" class="hover:text-secondary transition">مختاراتي</a></li>
+                        <li><a href="#" class="hover:text-secondary transition">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col items-center md:items-end">
+                    <h4 class="font-heading font-bold text-lg mb-4">تابعنا</h4>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md">FB</a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md">X</a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center hover:bg-secondary hover:text-primary transition font-bold shadow-md">IG</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- التوقيع (Avatar) -->
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-[#cca628] text-white flex items-center justify-center text-xl font-bold shadow-md">AH</div>
+                    <div class="text-right">
+                        <p class="text-lg font-bold text-slate-200">عمرو حمادة</p>
+                        <p class="text-xs text-slate-400">مطور ومصمم الواجهة</p>
+                    </div>
+                </div>
+                <div class="text-xs text-slate-400 text-center md:text-left">
+                    <p>© 2026 عظمة وجلال مصر. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- سكربتات (مؤشر القراءة + الوضع الليلي + الحفظ) -->
+    <script>
+        // 1. مؤشر تقدم القراءة
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById("reading-progress").style.width = scrolled + "%";
+        });
+
+        // 2. الوضع الليلي
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            htmlElement.classList.add('dark');
+            themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+        }
+        themeToggle.addEventListener('click', () => {
+            htmlElement.classList.toggle('dark');
+            if (htmlElement.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+                themeToggle.innerHTML = '<i class="fa-solid fa-sun"></i>';
+            } else {
+                localStorage.setItem('theme', 'light');
+                themeToggle.innerHTML = '<i class="fa-solid fa-moon"></i>';
+            }
+        });
+
+        // 3. نظام حفظ المقالات (متصل بمختاراتي)
+        const bookmarkBtns = document.querySelectorAll('.bookmark-btn');
+        let savedArticles = JSON.parse(localStorage.getItem('savedArticles')) || [];
+
+        bookmarkBtns.forEach(btn => {
+            const articleId = btn.getAttribute('data-id');
+            // إذا كان المقال محفوظاً مسبقاً، اجعل الزر باللون الذهبي
+            if (savedArticles.some(article => article.id === articleId)) {
+                btn.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+            }
+
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const id = this.getAttribute('data-id');
+                const title = this.getAttribute('data-title');
+                const img = this.getAttribute('data-img');
+                const cat = this.getAttribute('data-cat');
+                const url = this.getAttribute('data-url');
+                
+                const index = savedArticles.findIndex(article => article.id === id);
+
+                if (index > -1) {
+                    savedArticles.splice(index, 1);
+                    this.innerHTML = '<i class="fa-regular fa-bookmark"></i>';
+                    alert('تم إزالة المقال من مختاراتك.');
+                } else {
+                    savedArticles.push({ id, title, img, cat, url });
+                    this.innerHTML = '<i class="fa-solid fa-bookmark text-secondary"></i>';
+                    alert('تم حفظ المقال بنجاح في (مختاراتي). يمكنك العودة إليه لاحقاً.');
+                }
+                localStorage.setItem('savedArticles', JSON.stringify(savedArticles));
+            });
+        });
+    </script>
+</body>
+</html>
